@@ -7,7 +7,7 @@ const contactLinks = [
   { icon: Mail,        color: '#ec4899', bg: 'rgba(236,72,153,0.1)', label: 'ACM Email',    value: 'ramkumarp4@acm.org',           href: 'mailto:ramkumarp4@acm.org' },
   { icon: Phone,       color: '#10b981', bg: 'rgba(16,185,129,0.1)',  label: 'Phone',       value: '+91 7996656111',               href: 'tel:+917996656111' },
   { icon: Linkedin,    color: '#0ea5e9', bg: 'rgba(14,165,233,0.1)',  label: 'LinkedIn',    value: 'linkedin.com/in/palaniram',    href: 'https://linkedin.com/in/palaniram', ext: true },
-  { icon: Globe,       color: '#1e3a5f', bg: 'rgba(30,58,95,0.1)',   label: 'Personal Site',value: 'ramkumarp.in',                href: 'https://www.ramkumarp.in', ext: true },
+  { icon: Globe,       color: '#1e3a5f', bg: 'rgba(30,58,95,0.1)',   label: 'Personal Site',value: 'ramkumarp.in',                href: 'https://ramkumarp.in', ext: true },
   { icon: Globe,       color: '#f59e0b', bg: 'rgba(245,158,11,0.1)',  label: 'AI Platform', value: 'ramvector.com',                href: 'https://www.ramvector.com', ext: true },
   { icon: Github,      color: '#334155', bg: 'rgba(51,65,85,0.1)',   label: 'GitHub',       value: 'pganapathiramkumar-cell',      href: 'https://github.com/pganapathiramkumar-cell', ext: true },
   { icon: ExternalLink,color: '#a6ce39', bg: 'rgba(166,206,57,0.12)',label: 'ORCID',        value: '0009-0006-9439-5067',          href: 'https://orcid.org/0009-0006-9439-5067', ext: true },

@@ -8,7 +8,7 @@ const profile = [
   { icon: Mail,        label: 'ramkumarp4@acm.org',           href: 'mailto:ramkumarp4@acm.org' },
   { icon: Phone,       label: '+91 7996656111',               href: 'tel:+917996656111' },
   { icon: Linkedin,    label: 'linkedin.com/in/palaniram',    href: 'https://linkedin.com/in/palaniram', ext: true },
-  { icon: Globe,       label: 'ramkumarp.in',                 href: 'https://www.ramkumarp.in', ext: true },
+  { icon: Globe,       label: 'ramkumarp.in',                 href: 'https://ramkumarp.in', ext: true },
   { icon: Globe,       label: 'ramvector.com',                href: 'https://www.ramvector.com', ext: true },
   { icon: Github,      label: 'pganapathiramkumar-cell',      href: 'https://github.com/pganapathiramkumar-cell', ext: true },
   { icon: ExternalLink,label: 'ORCID: 0009-0006-9439-5067',  href: 'https://orcid.org/0009-0006-9439-5067', ext: true },
@@ -63,7 +63,11 @@ export default function About() {
           <div className={`${styles.right} fade-right`}>
             <div className={styles.profileCard}>
               <div className={styles.profileHeader}>
-                <div className={styles.profileAvatar}>RP</div>
+                <img
+                  src="/ramkumar-p-iim-lucknow-cto.jpg"
+                  alt="Ramkumar P — AI Architect at IIM Lucknow CTO Programme"
+                  className={styles.profileAvatar}
+                />
                 <div>
                   <div className={styles.profileName}>Ramkumar P</div>
                   <div className={styles.profileRole}>AI Architect · Enterprise Architect</div>

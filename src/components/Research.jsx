@@ -1,4 +1,4 @@
-import { ExternalLink, BookOpen, FlaskConical } from 'lucide-react';
+import { ExternalLink, BookOpen, FlaskConical, Zap, HeartPulse } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation.js';
 import styles from './Research.module.css';
 
@@ -28,8 +28,6 @@ const publications = [
     href: 'https://zenodo.org/records/19560252',
   },
 ];
-
-import { Zap, HeartPulse } from 'lucide-react';
 
 export default function Research() {
   const ref = useScrollAnimation();

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Home page — profile photos -->
+  <url>
+    <loc>https://ramkumarp.in/</loc>
+    <image:image>
+      <image:loc>https://ramkumarp.in/hero-profile.png</image:loc>
+      <image:title>Ramkumar P — AI Architect and Technology Leader</image:title>
+      <image:caption>Ramkumar P, AI Architect at Creative Synergies Group, Bangalore, India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-profile.webp</image:loc>
+      <image:title>Ramkumar P — AI Architect Profile</image:title>
+      <image:caption>Ramkumar P — AI Architect, Technology Leader, PES University PhD Researcher</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-iim-lucknow-cto.jpg</image:loc>
+      <image:title>Ramkumar P at IIM Lucknow Executive CTO Leadership Programme</image:title>
+      <image:caption>Ramkumar P at the IIM Lucknow Executive CTO Leadership Programme, November 2026, Lucknow, India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-iim-lucknow-2.jpg</image:loc>
+      <image:title>Ramkumar P at IIM Lucknow</image:title>
+      <image:caption>Ramkumar P at IIM Lucknow Executive Programme, 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-iim-cto-group.jpg</image:loc>
+      <image:title>Ramkumar P — IIM Lucknow CTO Programme Group Photo</image:title>
+      <image:caption>Ramkumar P with CTO Leadership Programme participants at IIM Lucknow, November 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-iim-cto-group-2.jpg</image:loc>
+      <image:title>Ramkumar P — IIM Lucknow CTO Programme Cohort</image:title>
+      <image:caption>CTO Leadership Programme cohort at IIM Lucknow including Ramkumar P, 2026</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-belfast-conference.jpg</image:loc>
+      <image:title>Ramkumar P at Belfast, UK — International Conference</image:title>
+      <image:caption>Ramkumar P at an international technology conference in Belfast, United Kingdom</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-belfast-uk-2.jpg</image:loc>
+      <image:title>Ramkumar P in Belfast, UK</image:title>
+      <image:caption>Ramkumar P — AI Architect, visiting Belfast, United Kingdom for a technology engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-pes-university.jpg</image:loc>
+      <image:title>Ramkumar P at PES University — M.Tech Data Science</image:title>
+      <image:caption>Ramkumar P at PES University, Bangalore, pursuing M.Tech in Data Science and Machine Learning</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-amazon-bangalore.jpg</image:loc>
+      <image:title>Ramkumar P at Amazon, Bangalore</image:title>
+      <image:caption>Ramkumar P at Amazon offices in Bangalore — technology and AI leadership engagement</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-sonata-software.jpg</image:loc>
+      <image:title>Ramkumar P at Sonata Software</image:title>
+      <image:caption>Ramkumar P at Sonata Software — enterprise technology and cloud architecture</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/og-image.png</image:loc>
+      <image:title>Ramkumar P — Social Share Card</image:title>
+      <image:caption>Ramkumar P — AI Architect, AI Researcher, Technology Leader | ramkumarp.in</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

@@ -43,7 +43,7 @@ export default function Navbar({ onFrameworks }) {
 
         {/* Brand logo */}
         <a href="#home" className={styles.logo} aria-label="Ramkumar P Home">
-          <img src="/logo-compact.png" alt="RP" className={styles.logoMark} />
+          <img src="/logo-compact.png" alt="Ramkumar P" className={styles.logoMark} />
           <div className={styles.logoText}>
             <span className={styles.logoName}>Ramkumar P</span>
             <span className={styles.logoSub}>AI Architect</span>
