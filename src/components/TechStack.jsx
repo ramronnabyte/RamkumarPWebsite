@@ -67,7 +67,7 @@ export default function TechStack() {
 
         <div className={styles.grid}>
           {categories.map(cat => (
-            <div key={cat.name} className={`${styles.category} fade-up`}>
+            <div key={cat.name} className={`${styles.category} scale-in`}>
               <div className={styles.catHeader}>
                 <div className={styles.catIcon} style={{ background: cat.bg, color: cat.color }}>
                   <cat.icon size={15} />

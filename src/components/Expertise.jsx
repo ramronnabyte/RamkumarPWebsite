@@ -86,7 +86,7 @@ export default function Expertise() {
 
         <div className={styles.grid}>
           {pillars.map(p => (
-            <div key={p.title} className={`${styles.card} fade-up`}>
+            <div key={p.title} className={`${styles.card} scale-in`}>
               <div className={styles.cardHeader}>
                 <div className={styles.iconWrap} style={{ background: p.bg, color: p.color }}>
                   <p.icon size={20} />

@@ -13,13 +13,28 @@ const links = [
 ];
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled]     = useState(false);
+  const [open, setOpen]             = useState(false);
+  const [activeId, setActiveId]     = useState('');
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', onScroll);
+    window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    const sections = Array.from(document.querySelectorAll('section[id]'));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) setActiveId('#' + entry.target.id);
+        });
+      },
+      { threshold: 0.25, rootMargin: '-80px 0px -45% 0px' }
+    );
+    sections.forEach(s => observer.observe(s));
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -38,7 +53,12 @@ export default function Navbar() {
         {/* Nav links */}
         <nav className={`${styles.nav} ${open ? styles.navOpen : ''}`}>
           {links.map(l => (
-            <a key={l.href} href={l.href} className={styles.navLink} onClick={() => setOpen(false)}>
+            <a
+              key={l.href}
+              href={l.href}
+              className={`${styles.navLink} ${activeId === l.href ? styles.navLinkActive : ''}`}
+              onClick={() => setOpen(false)}
+            >
               {l.label}
             </a>
           ))}

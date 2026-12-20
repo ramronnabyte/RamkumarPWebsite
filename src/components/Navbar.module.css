@@ -75,15 +75,31 @@
   flex: 1;
 }
 .navLink {
+  position: relative;
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-secondary);
   padding: 0.38rem 0.65rem;
   border-radius: 6px;
-  transition: color 150ms ease, background 150ms ease;
+  transition: color 200ms ease, background 200ms ease;
   white-space: nowrap;
 }
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0.65rem;
+  right: 0.65rem;
+  height: 2px;
+  background: var(--gold);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
 .navLink:hover { color: var(--navy); background: rgba(11,31,68,0.06); }
+.navLinkActive { color: var(--navy); font-weight: 700; }
+.navLinkActive::after { transform: scaleX(1); }
 
 /* ── Current role chip ── */
 .roleChip {

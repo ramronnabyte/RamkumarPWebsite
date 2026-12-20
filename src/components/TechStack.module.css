@@ -11,9 +11,17 @@
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.1rem 1.25rem;
-  transition: box-shadow 200ms ease, transform 200ms ease;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  will-change: transform;
 }
-.category:hover { box-shadow: var(--shadow-sm); transform: translateY(-1px); }
+.category:hover {
+  box-shadow: 0 8px 24px rgba(11,31,68,0.1), 0 2px 6px rgba(212,175,55,0.07);
+  border-color: var(--gold-border);
+  transform: translateY(-5px);
+}
+@media (pointer: coarse) {
+  .category:active { transform: scale(0.97) !important; transition: transform 0.1s ease !important; }
+}
 
 .catHeader {
   display: flex;
@@ -47,7 +55,20 @@
   gap: 0.5rem;
   font-size: 0.78rem;
   color: var(--text-secondary);
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
 }
+
+/* Stagger items when parent category becomes visible */
+:global(.scale-in.visible) .item:nth-child(1) { opacity:1; transform:none; transition-delay:0.06s; }
+:global(.scale-in.visible) .item:nth-child(2) { opacity:1; transform:none; transition-delay:0.11s; }
+:global(.scale-in.visible) .item:nth-child(3) { opacity:1; transform:none; transition-delay:0.16s; }
+:global(.scale-in.visible) .item:nth-child(4) { opacity:1; transform:none; transition-delay:0.21s; }
+:global(.scale-in.visible) .item:nth-child(5) { opacity:1; transform:none; transition-delay:0.26s; }
+:global(.scale-in.visible) .item:nth-child(6) { opacity:1; transform:none; transition-delay:0.31s; }
+:global(.scale-in.visible) .item:nth-child(7) { opacity:1; transform:none; transition-delay:0.36s; }
+:global(.scale-in.visible) .item:nth-child(8) { opacity:1; transform:none; transition-delay:0.41s; }
 
 .itemDot {
   width: 4px; height: 4px;
