@@ -3,6 +3,7 @@ import ScrollProgress from './components/ScrollProgress.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
+import PhotoCarousel from './components/PhotoCarousel.jsx';
 import Expertise from './components/Expertise.jsx';
 import Experience from './components/Experience.jsx';
 import AIShowcase from './components/AIShowcase.jsx';
@@ -44,6 +45,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <PhotoCarousel />
         <Expertise />
         <Experience />
         <AIShowcase />
