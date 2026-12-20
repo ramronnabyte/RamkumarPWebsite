@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="460" viewBox="0 0 1800 460">
+<rect width="1800" height="460" fill="none"/>
+<g transform="translate(35 35)">
+<text x="195" y="290" text-anchor="middle" font-family="Georgia,serif" font-size="270" font-style="italic" font-weight="bold" fill="#0B1F44">RP</text>
+<path d="M75 250 C130 340 285 335 345 125" fill="none" stroke="#D4AF37" stroke-width="15" stroke-linecap="round"/>
+</g>
+<path d="M450 75 V385" stroke="#D4AF37" stroke-width="4"/>
+<text x="520" y="180" font-family="Montserrat,Arial,sans-serif" font-size="92" font-weight="700" fill="#0B1F44">Ramkumar P</text>
+<path d="M525 220 H1320" stroke="#D4AF37" stroke-width="4"/>
+<text x="525" y="290" font-family="Montserrat,Arial,sans-serif" font-size="35" font-weight="600" letter-spacing="2" fill="#0B1F44">AI ARCHITECT  |  AI RESEARCHER</text>
+<text x="525" y="350" font-family="Montserrat,Arial,sans-serif" font-size="31" letter-spacing="2" fill="#0B1F44">TECHNOLOGY LEADER</text>
+</svg>
