@@ -20,13 +20,35 @@
 .slide {
   position: absolute;
   inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
-.media {
+/* Blurred version of the same photo fills background — no grey bars */
+.backdrop {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center;
+  filter: blur(22px) brightness(0.6) saturate(0.75);
+  transform: scale(1.12);
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+/* Foreground: full photo, never cropped */
+.media {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
   display: block;
   user-select: none;
 }
@@ -172,7 +194,7 @@
 }
 
 @media (max-width: 600px) {
-  .frame { aspect-ratio: 3 / 4; border-radius: 12px; }
+  .frame { border-radius: 12px; }
   .captionText { display: none; }
   .arrow { width: 32px; height: 32px; }
 }
