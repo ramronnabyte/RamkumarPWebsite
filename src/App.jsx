@@ -16,27 +16,37 @@ import Leadership from './components/Leadership.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import FrameworksPage from './pages/FrameworksPage.jsx';
+import AboutPage from './pages/AboutPage.jsx';
+import ResearchPage from './pages/ResearchPage.jsx';
+import ExperiencePage from './pages/ExperiencePage.jsx';
 
-const isFrameworksPath = () => window.location.pathname.startsWith('/frameworks');
+const getPage = (path) => {
+  if (path.startsWith('/frameworks')) return 'frameworks';
+  if (path.startsWith('/about'))      return 'about';
+  if (path.startsWith('/research'))   return 'research';
+  if (path.startsWith('/experience')) return 'experience';
+  return 'home';
+};
 
 export default function App() {
-  const [page, setPage] = useState(isFrameworksPath() ? 'frameworks' : 'home');
+  const [page, setPage] = useState(getPage(window.location.pathname));
 
   useEffect(() => {
-    const handler = () => setPage(isFrameworksPath() ? 'frameworks' : 'home');
+    const handler = () => setPage(getPage(window.location.pathname));
     window.addEventListener('popstate', handler);
     return () => window.removeEventListener('popstate', handler);
   }, []);
 
   const goTo = (path) => {
     window.history.pushState({}, '', path);
-    setPage(path.startsWith('/frameworks') ? 'frameworks' : 'home');
+    setPage(getPage(path));
     window.scrollTo(0, 0);
   };
 
-  if (page === 'frameworks') {
-    return <FrameworksPage onBack={() => goTo('/')} />;
-  }
+  if (page === 'frameworks') return <FrameworksPage onBack={() => goTo('/')} />;
+  if (page === 'about')      return <AboutPage      onBack={() => goTo('/')} />;
+  if (page === 'research')   return <ResearchPage   onBack={() => goTo('/')} />;
+  if (page === 'experience') return <ExperiencePage onBack={() => goTo('/')} />;
 
   return (
     <>

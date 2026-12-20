@@ -11,15 +11,22 @@ const socials = [
 ];
 
 const navLinks = [
-  { href: '#about',     label: 'About' },
-  { href: '#expertise', label: 'Expertise' },
-  { href: '#experience',label: 'Experience' },
-  { href: '#ai-systems',label: 'AI Systems' },
-  { href: '#projects',  label: 'Projects' },
-  { href: '#education', label: 'Education' },
+  { href: '#about',          label: 'About' },
+  { href: '#expertise',      label: 'Expertise' },
+  { href: '#experience',     label: 'Experience' },
+  { href: '#ai-systems',     label: 'AI Systems' },
+  { href: '#projects',       label: 'Projects' },
+  { href: '#education',      label: 'Education' },
   { href: '#certifications', label: 'Certifications' },
-  { href: '#research',  label: 'Research' },
-  { href: '#contact',   label: 'Contact' },
+  { href: '#research',       label: 'Research' },
+  { href: '#contact',        label: 'Contact' },
+];
+
+const pageLinks = [
+  { href: '/about',      label: 'About Page' },
+  { href: '/experience', label: 'Experience Page' },
+  { href: '/research',   label: 'Research Page' },
+  { href: '/frameworks', label: 'CTO360 Frameworks' },
 ];
 
 export default function Footer() {
@@ -40,6 +47,11 @@ export default function Footer() {
 
           <nav className={styles.nav}>
             {navLinks.map(l => (
+              <a key={l.href} href={l.href} className={styles.navLink}>{l.label}</a>
+            ))}
+          </nav>
+          <nav className={styles.nav}>
+            {pageLinks.map(l => (
               <a key={l.href} href={l.href} className={styles.navLink}>{l.label}</a>
             ))}
           </nav>

@@ -28,4 +28,22 @@
     <priority>0.9</priority>
     <lastmod>2026-12-20</lastmod>
   </url>
+  <url>
+    <loc>https://ramkumarp.in/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ramkumarp.in/research</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ramkumarp.in/experience</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-20</lastmod>
+  </url>
 </urlset>
