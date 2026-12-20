@@ -68,7 +68,7 @@ export default function Certifications() {
           <h2 className="section-title">Credentialed Across <span>AI, Cloud & Architecture</span></h2>
           <p className="section-sub">
             {total} industry certifications ({active} active) spanning enterprise cloud architecture,
-            AI engineering, and cognitive project management — issued by Microsoft, Anthropic, PMI, and LinkedIn.
+            AI engineering, and cognitive project management, issued by Microsoft, Anthropic, PMI, and LinkedIn.
           </p>
         </div>
 

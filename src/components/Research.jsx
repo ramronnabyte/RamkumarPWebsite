@@ -41,7 +41,7 @@ export default function Research() {
           <span className="section-label">Research & Publications</span>
           <h2 className="section-title">Academic Contributions to <span>Applied AI</span></h2>
           <p className="section-sub">
-            Bridging enterprise practice with academic rigour — peer-reviewed work published
+            Bridging enterprise practice with academic rigour. Peer-reviewed work published
             on Zenodo and indexed on ORCID.
           </p>
         </div>

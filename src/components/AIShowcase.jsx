@@ -30,7 +30,7 @@ export default function AIShowcase() {
           <span className="section-label">AI & GenAI Systems</span>
           <h2 className="section-title">Production-Grade <span>AI Architecture</span></h2>
           <p className="section-sub">
-            Designing AI systems that survive contact with the enterprise — robust, observable,
+            Designing AI systems that survive contact with the enterprise: robust, observable,
             governed, and aligned to real business outcomes.
           </p>
         </div>

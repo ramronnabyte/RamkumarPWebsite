@@ -14,11 +14,11 @@ const contactLinks = [
 ];
 
 const engagements = [
-  'Enterprise AI strategy advisory & board consulting',
-  'Conference keynotes & enterprise AI workshops',
-  'Joint AI research & PhD academic partnerships',
-  'Zenodo publications & open-source collaboration',
-  'Guest lectures & university AI curriculum input',
+  'Enterprise AI Strategy Advisory & Board Consulting',
+  'Conference Keynotes & Enterprise AI Workshops',
+  'Joint AI Research & PhD Academic Partnerships',
+  'Zenodo Publications & Open-Source Collaboration',
+  'Guest Lectures & University AI Curriculum Input',
 ];
 
 const tracks = [
