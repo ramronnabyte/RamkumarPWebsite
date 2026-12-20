@@ -101,6 +101,30 @@
 .navLinkActive { color: var(--navy); font-weight: 700; }
 .navLinkActive::after { transform: scaleX(1); }
 
+/* ── Frameworks button ── */
+.frameworksBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--navy);
+  background: rgba(212,175,55,0.08);
+  border: 1.5px solid rgba(212,175,55,0.35);
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.01em;
+}
+.frameworksBtn:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: white;
+}
+
 /* ── Current role chip ── */
 .roleChip {
   display: flex;
@@ -141,6 +165,7 @@
 @media (max-width: 860px) {
   .hamburger { display: flex; }
   .roleChip { display: none; }
+  .frameworksBtn { display: none; }
   .nav {
     display: none;
     position: fixed;

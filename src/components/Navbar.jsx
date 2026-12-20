@@ -12,7 +12,7 @@ const links = [
   { href: '#contact',        label: 'Contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ onFrameworks }) {
   const [scrolled, setScrolled]     = useState(false);
   const [open, setOpen]             = useState(false);
   const [activeId, setActiveId]     = useState('');
@@ -63,6 +63,21 @@ export default function Navbar() {
             </a>
           ))}
         </nav>
+
+        {/* Frameworks quick-launch */}
+        <button
+          className={styles.frameworksBtn}
+          onClick={() => { setOpen(false); onFrameworks?.(); }}
+          title="69 CTO360 Frameworks"
+        >
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+            <rect x="0.5" y="0.5" width="5" height="5" rx="1.2" stroke="currentColor" strokeWidth="1.2"/>
+            <rect x="7.5" y="0.5" width="5" height="5" rx="1.2" stroke="currentColor" strokeWidth="1.2"/>
+            <rect x="0.5" y="7.5" width="5" height="5" rx="1.2" stroke="currentColor" strokeWidth="1.2"/>
+            <rect x="7.5" y="7.5" width="5" height="5" rx="1.2" stroke="currentColor" strokeWidth="1.2"/>
+          </svg>
+          Frameworks
+        </button>
 
         {/* Current role badge */}
         <div className={styles.roleChip}>

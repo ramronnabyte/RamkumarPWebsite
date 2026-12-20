@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import ScrollProgress from './components/ScrollProgress.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
@@ -13,12 +14,33 @@ import Research from './components/Research.jsx';
 import Leadership from './components/Leadership.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
+import FrameworksPage from './pages/FrameworksPage.jsx';
+
+const isFrameworksPath = () => window.location.pathname.startsWith('/frameworks');
 
 export default function App() {
+  const [page, setPage] = useState(isFrameworksPath() ? 'frameworks' : 'home');
+
+  useEffect(() => {
+    const handler = () => setPage(isFrameworksPath() ? 'frameworks' : 'home');
+    window.addEventListener('popstate', handler);
+    return () => window.removeEventListener('popstate', handler);
+  }, []);
+
+  const goTo = (path) => {
+    window.history.pushState({}, '', path);
+    setPage(path.startsWith('/frameworks') ? 'frameworks' : 'home');
+    window.scrollTo(0, 0);
+  };
+
+  if (page === 'frameworks') {
+    return <FrameworksPage onBack={() => goTo('/')} />;
+  }
+
   return (
     <>
       <ScrollProgress />
-      <Navbar />
+      <Navbar onFrameworks={() => goTo('/frameworks')} />
       <main>
         <Hero />
         <About />
