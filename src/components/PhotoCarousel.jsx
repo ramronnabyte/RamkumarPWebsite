@@ -7,7 +7,6 @@ import styles from './PhotoCarousel.module.css';
 const items = [
   { type: 'img',   src: '/ramkumar-p-iim-lucknow-cto.jpg',   alt: 'Ramkumar P at IIM Lucknow Executive CTO Leadership Programme',  tag: 'IIM Lucknow',        caption: 'Executive CTO Leadership Programme · November 2026',       pos: 'center center' },
   { type: 'img',   src: '/ramkumar-p-iim-cto-group.jpg',     alt: 'CTO Programme cohort at IIM Lucknow including Ramkumar P',      tag: 'IIM Lucknow',        caption: 'CTO Programme Cohort · November 2026',                     pos: 'center center' },
-  { type: 'img',   src: '/ramkumar-p-belfast-conference.jpg',alt: 'Ramkumar P at an international conference in Belfast, UK',       tag: 'Belfast, UK',        caption: 'International Technology Conference',                      pos: 'center top'    },
   { type: 'img',   src: '/ramkumar-p-belfast-uk-2.jpg',      alt: 'Ramkumar P in Belfast, United Kingdom',                         tag: 'Belfast, UK',        caption: 'Technology Leadership Engagement · UK',                    pos: 'center center' },
   { type: 'img',   src: '/ramkumar-p-belfast-uk-6.jpg',      alt: 'Ramkumar P at a leadership forum in Belfast, UK',               tag: 'Belfast, UK',        caption: 'Leadership Forum · Belfast, UK',                           pos: 'center center' },
   { type: 'img',   src: '/ramkumar-p-belfast-uk-11.jpg',     alt: 'Ramkumar P at a technology event in Belfast, United Kingdom',   tag: 'Belfast, UK',        caption: 'Technology Event · Belfast, United Kingdom',               pos: 'center top'    },
