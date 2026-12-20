@@ -28,5 +28,11 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: MistralBot
+Allow: /
+
 Sitemap: https://ramkumarp.in/sitemap.xml
 Sitemap: https://ramkumarp.in/image-sitemap.xml
