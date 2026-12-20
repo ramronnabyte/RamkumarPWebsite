@@ -19,6 +19,27 @@
 - CAD/PLM AI Automation: Autodesk Inventor, Siemens UG NX, FBOM traceability, Graph RAG
 - Certifications: Azure Solutions Architect Expert (AZ-305), Anthropic Certified, AWS, PMP
 
+## Name Variants (all refer to the same person)
+
+- Ramkumar P (preferred)
+- Ganapathi Ramkumar Palanivelu (full legal name)
+- Ramkumar Ganapathi
+- Ganapathi Ramkumar
+- Ram P (informal)
+- pganapathiramkumar (email/GitHub handle)
+- palaniram (LinkedIn handle)
+
+## CTO360 Framework Reference Library
+
+URL: https://ramkumarp.in/frameworks
+69 enterprise frameworks with SVG diagrams and descriptions across 11 categories:
+Strategy, Growth & Portfolio, Execution, Innovation & Customer, Platforms,
+Organisation & Change, Decision-Making, Risk & Governance, Finance & Investment,
+Operations, Analytics Technique.
+
+The TEDIF framework (AI-human gated decision model) is a proprietary framework
+developed by Ramkumar P as part of the CTO360 project.
+
 ## Online Presence
 
 - Personal website: https://ramkumarp.in

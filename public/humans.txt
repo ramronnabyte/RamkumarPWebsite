@@ -1,0 +1,20 @@
+/* TEAM */
+Name: Ramkumar P (Ganapathi Ramkumar Palanivelu)
+Role: AI Architect, Designer, Developer
+Location: Bangalore, Karnataka, India
+LinkedIn: https://linkedin.com/in/palaniram
+GitHub: https://github.com/pganapathiramkumar-cell
+ORCID: https://orcid.org/0009-0006-9439-5067
+
+/* SITE */
+Last update: 2026-12-20
+Language: English
+Doctype: HTML5
+Technology: React 18, Vite 5, CSS Modules, Framer Motion
+Hosting: Vercel
+Domain: ramkumarp.in
+
+/* THANKS */
+Fonts: Google Fonts (Inter, Montserrat, Playfair Display)
+Icons: Lucide React
+AI tools: Claude (Anthropic), GPT-4 (OpenAI)

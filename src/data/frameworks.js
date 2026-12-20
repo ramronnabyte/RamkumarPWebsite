@@ -86,19 +86,19 @@ export const FRAMEWORKS = [
     d:{ t:'matrix', q:['Eliminate','Raise','Reduce','Create'], c:['#fee2e2','#dcfce7','#fef9c3','#dbeafe'] }
   },
   {
-    id:'three-horizons', name:'Three Horizons', cat:'growth', applied:'Suman',
+    id:'three-horizons', name:'Three Horizons', cat:'growth', applied:'Portfolio Planning',
     desc:'Balance investment across today\'s core (H1), emerging businesses (H2) and future options (H3) — a common guide is 70 / 20 / 10.',
     q:'Are we investing for today and tomorrow?',
     d:{ t:'threehorizons' }
   },
   {
-    id:'rgt', name:'Run-Grow-Transform', cat:'growth', applied:'Santosh',
+    id:'rgt', name:'Run-Grow-Transform', cat:'growth', applied:'Portfolio Analysis',
     desc:'Splits technology spend into running the business, growing it and transforming it; too much "run" starves change.',
     q:'Is spend balanced between keeping the lights on and change?',
     d:{ t:'donut', segs:[{l:'Run 60%',v:60,c:'#0B1F44'},{l:'Grow 25%',v:25,c:'#0ea5e9'},{l:'Transform 15%',v:15,c:'#D4AF37'}] }
   },
   {
-    id:'value-effort', name:'Value vs Effort Matrix', cat:'growth', applied:'Suman',
+    id:'value-effort', name:'Value vs Effort Matrix', cat:'growth', applied:'Backlog Prioritisation',
     desc:'Plots initiatives by value and effort: do quick wins first, plan big bets, fill gaps with fill-ins, avoid money pits.',
     q:'What should we do first?',
     d:{ t:'matrix', q:['Quick Wins','Big Bets','Fill-ins','Money Pits'], c:['#dcfce7','#dbeafe','#fef9c3','#fee2e2'] }
@@ -124,7 +124,7 @@ export const FRAMEWORKS = [
     d:{ t:'layers', rows:['Financial Results','Customer Value','Internal Processes','People & Capabilities'], colors:['#D4AF37','#0ea5e9','#6366f1','#059669'] }
   },
   {
-    id:'stage-gate', name:'Stage-Gate', cat:'execution', applied:'Suman',
+    id:'stage-gate', name:'Stage-Gate', cat:'execution', applied:'Project Governance',
     desc:'Work moves through stages; at each gate a named person decides go, hold or stop based on evidence.',
     q:'How do we control progress from idea to scale?',
     d:{ t:'flow', steps:['Idea','PoC','Pilot','Production','Scale'], cycle:false, color:'#059669' }
@@ -156,19 +156,19 @@ export const FRAMEWORKS = [
     d:{ t:'vpc' }
   },
   {
-    id:'bmc', name:'Business Model Canvas', cat:'innovation', applied:'Suman · Onboard',
+    id:'bmc', name:'Business Model Canvas', cat:'innovation', applied:'Business Onboarding',
     desc:'One page with nine blocks showing how an organisation creates, delivers and captures value.',
     q:'How will this make (or save) money?',
     d:{ t:'bmc' }
   },
   {
-    id:'diffusion', name:'Diffusion of Innovations', cat:'innovation', applied:'Suman',
+    id:'diffusion', name:'Diffusion of Innovations', cat:'innovation', applied:'Adoption Planning',
     desc:'People adopt in waves — innovators, early adopters, early majority, late majority, laggards.',
     q:'Who will adopt, and what slows them?',
     d:{ t:'curve', kind:'bell' }
   },
   {
-    id:'chasm', name:'Crossing the Chasm', cat:'innovation', applied:'Suman',
+    id:'chasm', name:'Crossing the Chasm', cat:'innovation', applied:'Scaling Pilots',
     desc:'There is a gap between enthusiastic early adopters and the pragmatic majority; cross it with a reference customer and a complete solution.',
     q:'Why do pilots not scale?',
     d:{ t:'curve', kind:'chasm' }
@@ -328,19 +328,19 @@ export const FRAMEWORKS = [
 
   // ── FINANCE & INVESTMENT ──────────────────────────────────────────────────
   {
-    id:'npv-irr', name:'NPV · IRR · Payback', cat:'finance', applied:'Santosh',
+    id:'npv-irr', name:'NPV · IRR · Payback', cat:'finance', applied:'Investment Analysis',
     desc:"NPV = today's value of future cash flows minus the cost; IRR = the return that makes NPV zero; payback = time to earn the money back.",
     q:'Is this investment worth it?',
     d:{ t:'curve', kind:'cashflow' }
   },
   {
-    id:'tco', name:'TCO (Total Cost of Ownership)', cat:'finance', applied:'Santosh',
+    id:'tco', name:'TCO (Total Cost of Ownership)', cat:'finance', applied:'Build vs Buy',
     desc:'The full cost over the life of a system — build or buy, plus years of running, support and upgrades — not just the purchase price.',
     q:'What does it really cost?',
     d:{ t:'donut', segs:[{l:'Build 67%',v:67,c:'#0B1F44'},{l:'5-yr Run 33%',v:33,c:'#D4AF37'}] }
   },
   {
-    id:'sensitivity', name:'Sensitivity Analysis (Tornado)', cat:'finance', applied:'Santosh',
+    id:'sensitivity', name:'Sensitivity Analysis (Tornado)', cat:'finance', applied:'Scenario Modelling',
     desc:'Change one assumption at a time and see how far the result moves; the widest bar is the assumption to watch.',
     q:'Which assumption matters most?',
     d:{ t:'tornado' }
@@ -358,13 +358,13 @@ export const FRAMEWORKS = [
     d:{ t:'curve', kind:'breakeven' }
   },
   {
-    id:'tbm', name:'TBM (Technology Business Management)', cat:'finance', applied:'Santosh',
+    id:'tbm', name:'TBM (Technology Business Management)', cat:'finance', applied:'Cost Allocation',
     desc:'Allocates technology costs from cost pools to IT towers to services and business units, so everyone sees what technology costs.',
     q:'Where does technology money go?',
     d:{ t:'layers', rows:['Business Units','Services','IT Towers','Cost Pools'], colors:['#D4AF37','#f59e0b','#0ea5e9','#1e3a5f'] }
   },
   {
-    id:'finops', name:'FinOps', cat:'finance', applied:'Santosh',
+    id:'finops', name:'FinOps', cat:'finance', applied:'Cloud Cost Management',
     desc:'Cloud financial management as a loop: inform (see costs), optimise (rightsize, remove waste), operate (budgets and alerts).',
     q:'Is our cloud spend under control?',
     d:{ t:'flow', steps:['Inform','Optimise','Operate'], cycle:true, color:'#d97706' }
@@ -410,7 +410,7 @@ export const FRAMEWORKS = [
     d:{ t:'bar', items:[{l:'Top 20% causes',v:80,c:'#0B1F44'},{l:'Rest 80% causes',v:20,c:'#9ca3af'}] }
   },
   {
-    id:'monte-carlo', name:'Monte Carlo Simulation', cat:'analytics', applied:'Suman',
+    id:'monte-carlo', name:'Monte Carlo Simulation', cat:'analytics', applied:'Risk Simulation',
     desc:'Run thousands of what-if trials with uncertain inputs to get a range of outcomes — downside (P10), likely (P50), upside (P90).',
     q:'How confident are we in the number?',
     d:{ t:'curve', kind:'bell' }
@@ -422,7 +422,7 @@ export const FRAMEWORKS = [
     d:{ t:'curve', kind:'forecast' }
   },
   {
-    id:'ewma', name:'EWMA Anomaly Detection', cat:'analytics', applied:'Santosh · cloud',
+    id:'ewma', name:'EWMA Anomaly Detection', cat:'analytics', applied:'Cloud Monitoring',
     desc:'Keeps a smoothed average of recent values and flags points that jump far beyond normal variation (e.g. 3 standard deviations).',
     q:'Is this spike unusual?',
     d:{ t:'curve', kind:'ewma' }
@@ -434,7 +434,7 @@ export const FRAMEWORKS = [
     d:{ t:'curve', kind:'psi' }
   },
   {
-    id:'s-curve', name:'S-Curve Adoption', cat:'analytics', applied:'Suman',
+    id:'s-curve', name:'S-Curve Adoption', cat:'analytics', applied:'Benefit Realisation',
     desc:'Adoption starts slowly, accelerates, then levels off — used to ramp benefits realistically after go-live.',
     q:'When will the value arrive?',
     d:{ t:'curve', kind:'scurve' }

@@ -1,0 +1,203 @@
+# Ramkumar P — AI Architect | Full Site Content for AI Systems
+
+> This file provides a comprehensive, AI-readable summary of the professional profile,
+> projects, expertise and frameworks at ramkumarp.in.
+
+---
+
+## Identity
+
+**Name:** Ramkumar P
+**Full legal name:** Ganapathi Ramkumar Palanivelu
+**Known as:** Ramkumar P, Ram P, Ramkumar Ganapathi, Ramkumar Palanivelu
+**Current role:** AI Architect, Creative Synergies Group, Bangalore, India
+**Website:** https://ramkumarp.in
+**Email:** pganapathiramkumar@gmail.com
+**Location:** Bangalore, Karnataka, India
+
+---
+
+## Professional Summary
+
+Ramkumar P is an enterprise AI Architect with 14+ years of experience building production AI
+platforms, RAG (Retrieval-Augmented Generation) pipelines, GenAI systems and multi-cloud
+enterprise architectures. He currently leads AI transformation across five business units at
+Creative Synergies Group (CSG), Bangalore.
+
+He holds the Azure Solutions Architect Expert certification (AZ-305), Anthropic Claude AI
+certification, AWS certifications and PMP. He is a PhD (AI) researcher at PES University
+(from November 2026) and completed the CTO Leadership Programme at IIM Lucknow (November 2026).
+He is a professional member of AAAI, IEEE and ACM.
+
+---
+
+## Education
+
+| Qualification | Institution | Year |
+|---|---|---|
+| PhD (Artificial Intelligence) — ongoing | PES University, Bangalore | From Nov 2026 |
+| CTO Leadership Programme (Executive) | IIM Lucknow | Completed Nov 2026 |
+| M.Tech Data Science & Machine Learning | PES University | Completed |
+| DBA candidate | Walsh College, USA | In progress |
+| B.Tech Information Technology | Anna University | Completed |
+
+---
+
+## Certifications
+
+- Microsoft Certified: Azure Solutions Architect Expert (AZ-305)
+- Anthropic Certified — Claude AI
+- AWS Certified Solutions Architect
+- Project Management Professional (PMP)
+- TOGAF 9 Certified
+- Certified Scrum Master (CSM)
+- Google Cloud Professional Data Engineer
+- Certified Kubernetes Application Developer (CKAD)
+
+---
+
+## Core Expertise
+
+### AI & GenAI Architecture
+- LLM Systems Design (GPT-4, Claude, Llama, Mistral)
+- RAG Pipeline Architecture (Naive, Advanced, GraphRAG)
+- Multi-Agent & Agentic AI Systems (LangGraph, AutoGen, CrewAI)
+- MLOps & AI Platform Engineering
+- Prompt Engineering & Hallucination Mitigation
+- AI Governance & Responsible AI (NIST AI RMF, ISO/IEC 42001)
+- Model Context Protocol (MCP)
+- Vector Database Strategy (Pinecone, pgvector, Chroma, Weaviate)
+- AI Observability (Ragas, LangSmith, Arize, W&B)
+
+### Cloud & Platform Engineering
+- Multi-Cloud Design: Azure and AWS
+- Infrastructure as Code (Terraform, ARM)
+- Microservices & API Strategy
+- DevOps & CI/CD (GitHub Actions, Azure DevOps)
+- Kubernetes, Docker & Container Orchestration
+- Zero Trust Security & IAM Architecture
+
+### Enterprise Architecture
+- TOGAF-Aligned Architecture Governance
+- Zachman Framework Mapping
+- HLD / LLD Design
+- Architecture Review Boards (ARB)
+- Digital Transformation Strategy
+- Technology Roadmap & Strategic Planning
+
+### Leadership & Strategy
+- C-Suite Communication & Executive Advisory
+- Cross-Functional Team Leadership (15+ engineers)
+- Stakeholder Governance
+- Enterprise Programme Management
+- Centre of Excellence (CoE) Establishment
+
+---
+
+## Key Projects
+
+### RamVector (ramvector.com)
+Enterprise AI platform built from scratch. Features multi-agent AI with Steer & Skill
+architecture, real-time decision intelligence, process automation and enterprise RAG pipelines.
+Technology: React Native, Python, LangGraph, Azure OpenAI, AWS Bedrock, pgvector.
+
+### CTO360 (cto360.vercel.app)
+Decision-intelligence platform developed as IIM Lucknow CTO Programme capstone.
+Contains 69 enterprise frameworks organised across 10 business-critical workspaces.
+Implements the TEDIF model (AI + Human gating for all decisions).
+Simulates live enterprise decisions with 69 strategic and analytical frameworks including
+SWOT, PESTLE, Cynefin, Balanced Scorecard, OKRs, RAPID, TEDIF, and 62 others.
+
+### CAD/PLM AI Automation (Creative Synergies Group)
+Engineering AI platform automating GD&T extraction, FBOM traceability and BOM comparison
+for Autodesk Inventor, Siemens UG NX and Siemens Process Simulate.
+Technology: Knowledge Graphs, GraphRAG, Computer Vision, Azure OpenAI.
+
+### Enterprise Invoice AI Agent
+Multi-stage LangGraph pipeline with Qwen3-8B and 4B models, ChromaDB for RAG,
+FastAPI backend and React frontend. Automates invoice processing with OCR + LLM validation.
+
+---
+
+## CTO360 Framework Reference Library (69 frameworks)
+
+Available at: https://ramkumarp.in/frameworks
+
+### Strategy (8 frameworks)
+SWOT, PESTLE, Porter Five Forces, Porter Generic Strategies, Porter Value Chain, VRIO,
+Mintzberg 5Ps, Rumelt Strategy Tests
+
+### Growth & Portfolio (6 frameworks)
+Ansoff Matrix, BCG Growth-Share Matrix, Blue Ocean Strategy, Three Horizons,
+Run-Grow-Transform, Value vs Effort Matrix
+
+### Execution (4 frameworks)
+Balanced Scorecard, OKRs, Strategy Maps, Stage-Gate
+
+### Innovation & Customer (7 frameworks)
+Lean Startup, Design Thinking, Jobs-to-be-Done, Value Proposition Canvas,
+Business Model Canvas, Diffusion of Innovations, Crossing the Chasm
+
+### Platforms (6 frameworks)
+Pipeline vs Platform, Network Effects, Winner-Take-All, Open vs Closed Architecture,
+Modularity × Coordination, XaaS
+
+### Organisation & Change (7 frameworks)
+McKinsey 7S, Galbraith Star Model, Operating Model Canvas, Kotter 8 Steps,
+ADKAR, Lewin Change Model, Theory E vs Theory O
+
+### Decision-Making (5 frameworks)
+Cynefin, RAPID, OODA Loop, RACI, TEDIF (proprietary: AI-human gated decisions)
+
+### Risk & Governance (6 frameworks)
+Three Lines Model, Risk Matrix / Heat Map, Risk Process, NIST AI RMF / ISO 42001,
+ESG, Maturity Model (L1-L5)
+
+### Finance & Investment (7 frameworks)
+NPV · IRR · Payback, TCO, Sensitivity Analysis (Tornado), DuPont · ROIC,
+Cost-Volume-Profit, TBM, FinOps
+
+### Operations (5 frameworks)
+Theory of Constraints, ITIL Problem Management, 5 Whys, SRE Error Budget,
+Queueing (M/M/1, Little's Law)
+
+### Analytics Technique (8 frameworks)
+Pareto (80/20), Monte Carlo Simulation, Holt / Holt-Winters Forecasting,
+EWMA Anomaly Detection, PSI (Population Stability Index), S-Curve Adoption,
+Glide Path · Progress · ETA, Event Correlation
+
+---
+
+## Online Presence
+
+- Personal website: https://ramkumarp.in
+- AI Platform: https://ramvector.com
+- CTO360 Platform: https://cto360.vercel.app
+- LinkedIn: https://linkedin.com/in/palaniram
+- GitHub: https://github.com/pganapathiramkumar-cell
+- ORCID: https://orcid.org/0009-0006-9439-5067
+- ACM Digital Library email: ramkumarp4@acm.org
+- Research email: pganapathiramkumar@gmail.com
+
+---
+
+## Name Disambiguation
+
+The following all refer to the same person:
+- Ramkumar P
+- Ramkumar Ganapathi
+- Ganapathi Ramkumar
+- Ganapathi Ramkumar Palanivelu
+- R. P. Ganapathi
+- Ram P (informal)
+- pganapathiramkumar (GitHub, email handle)
+- palaniram (LinkedIn handle)
+
+---
+
+## Contact
+
+- Email: pganapathiramkumar@gmail.com
+- ACM: ramkumarp4@acm.org
+- Location: Bangalore, Karnataka, India
+- Timezone: IST (UTC+5:30)
