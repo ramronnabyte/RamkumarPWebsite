@@ -28,7 +28,7 @@ const degrees = [
     status: 'Completed',
     color: '#f59e0b',
     barColor: 'linear-gradient(90deg, #f59e0b, #fbbf24)',
-    desc: 'Executive leadership programme focused on CTO and technology leadership competencies.',
+    desc: 'Executive programme on CTO and technology leadership. Capstone: CTO360, a live decision-intelligence control tower applying 69 enterprise frameworks across strategy, risk, finance, and operations — built on the TEDIF model (AI recommends, human decides, audit trail).',
   },
   {
     degree: 'M.Tech, Data Science & Machine Learning',

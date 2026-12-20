@@ -1,4 +1,4 @@
-import { ExternalLink, Github, Smartphone, Zap, HeartPulse } from 'lucide-react';
+import { ExternalLink, Github, Smartphone, Zap, HeartPulse, LayoutDashboard } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation.js';
 import styles from './Projects.module.css';
 
@@ -19,6 +19,24 @@ const projects = [
     links: [
       { label: 'Live Demo', href: 'https://www.ramvector.com', primary: true },
       { label: 'GitHub',    href: 'https://github.com/pganapathiramkumar-cell/RamVectorWeb', primary: false },
+    ],
+    featured: true,
+  },
+  {
+    icon: LayoutDashboard,
+    color: '#D4AF37',
+    bg: 'rgba(212,175,55,0.1)',
+    badges: [{ label: 'Live', color: '#10b981' }, { label: 'IIM Lucknow Capstone', color: '#D4AF37' }],
+    title: 'CTO360: Enterprise Technology Control Tower',
+    desc: 'Capstone project from the IIM Lucknow CTO Programme. A live decision-intelligence platform simulating a 3-CTO team governing 3 enterprise business units across 16 departments. Built on TEDIF (AI recommends, humans decide, audit trail active) with 69 frameworks spanning strategy, finance, risk, operations and analytics.',
+    impact: [
+      { value: '69',    label: 'Frameworks Applied' },
+      { value: '3',     label: 'Business Units' },
+      { value: 'Live',  label: 'Decision Simulation' },
+    ],
+    stack: ['TEDIF Framework', 'Balanced Scorecard', 'OKRs', 'Cynefin', 'RAPID', 'Run-Grow-Transform', 'Three Horizons', 'ADKAR', 'Kotter 8 Steps', 'React', 'Vercel'],
+    links: [
+      { label: 'Live Platform', href: 'https://cto360.vercel.app', primary: true },
     ],
     featured: true,
   },
