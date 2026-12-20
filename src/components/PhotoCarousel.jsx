@@ -5,22 +5,16 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation.js';
 import styles from './PhotoCarousel.module.css';
 
 const items = [
-  { type: 'img',   src: '/ramkumar-p-iim-lucknow-cto.jpg',   alt: 'Ramkumar P at IIM Lucknow Executive CTO Leadership Programme',       tag: 'IIM Lucknow',        caption: 'Executive CTO Leadership Programme · November 2026' },
-  { type: 'img',   src: '/ramkumar-p-iim-lucknow-2.jpg',      alt: 'Ramkumar P at IIM Lucknow Executive Programme',                       tag: 'IIM Lucknow',        caption: 'Executive Programme · Lucknow, India' },
-  { type: 'img',   src: '/ramkumar-p-iim-cto-group.jpg',      alt: 'CTO Programme cohort at IIM Lucknow including Ramkumar P',            tag: 'IIM Lucknow',        caption: 'CTO Programme Cohort · November 2026' },
-  { type: 'img',   src: '/ramkumar-p-iim-cto-group-2.jpg',    alt: 'CTO Leadership Programme group photo at IIM Lucknow',                 tag: 'IIM Lucknow',        caption: 'Leadership Cohort · IIM Lucknow Executive Programme' },
-  { type: 'img',   src: '/ramkumar-p-belfast-conference.jpg', alt: 'Ramkumar P at an international conference in Belfast, UK',             tag: 'Belfast, UK',        caption: 'International Technology Conference' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-2.jpg',       alt: 'Ramkumar P in Belfast, United Kingdom',                               tag: 'Belfast, UK',        caption: 'Technology Leadership Engagement · UK' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-3.jpg',       alt: 'Ramkumar P at a technology event in Belfast, UK',                     tag: 'Belfast, UK',        caption: 'International Engagement · Belfast' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-4.jpg',       alt: 'Ramkumar P in Belfast, UK — professional engagement',                 tag: 'Belfast, UK',        caption: 'Technology Conference · Belfast, UK' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-5.jpg',       alt: 'Ramkumar P at an event in Belfast, UK',                               tag: 'Belfast, UK',        caption: 'Professional Engagement · United Kingdom' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-6.jpg',       alt: 'Ramkumar P at a leadership forum in Belfast, UK',                     tag: 'Belfast, UK',        caption: 'Leadership Forum · Belfast, UK' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-7.jpg',       alt: 'Ramkumar P at an international conference in Belfast',                tag: 'Belfast, UK',        caption: 'International Conference · Belfast' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-11.jpg',      alt: 'Ramkumar P at a technology event in Belfast, United Kingdom',         tag: 'Belfast, UK',        caption: 'Technology Event · Belfast, United Kingdom' },
-  { type: 'img',   src: '/ramkumar-p-pes-university.jpg',     alt: 'Ramkumar P at PES University, Bangalore',                             tag: 'PES University',     caption: 'M.Tech Data Science & Machine Learning · Bangalore' },
-  { type: 'video', src: '/ramkumar-p-pes-university.mp4',     alt: 'Ramkumar P — PES University Bangalore',                               tag: 'PES University',     caption: 'M.Tech Research · Bangalore, India' },
-  { type: 'img',   src: '/ramkumar-p-amazon-bangalore.jpg',   alt: 'Ramkumar P at Amazon offices, Bangalore',                             tag: 'Amazon · Bangalore', caption: 'Technology Leadership · Amazon · Bangalore, India' },
-  { type: 'img',   src: '/ramkumar-p-sonata-software.jpg',    alt: 'Ramkumar P at Sonata Software',                                       tag: 'Sonata Software',    caption: 'Enterprise Architecture & Cloud Delivery' },
+  { type: 'img',   src: '/ramkumar-p-iim-lucknow-cto.jpg',   alt: 'Ramkumar P at IIM Lucknow Executive CTO Leadership Programme',  tag: 'IIM Lucknow',        caption: 'Executive CTO Leadership Programme · November 2026',       pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-iim-cto-group.jpg',     alt: 'CTO Programme cohort at IIM Lucknow including Ramkumar P',      tag: 'IIM Lucknow',        caption: 'CTO Programme Cohort · November 2026',                     pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-belfast-conference.jpg',alt: 'Ramkumar P at an international conference in Belfast, UK',       tag: 'Belfast, UK',        caption: 'International Technology Conference',                      pos: 'center top'    },
+  { type: 'img',   src: '/ramkumar-p-belfast-uk-2.jpg',      alt: 'Ramkumar P in Belfast, United Kingdom',                         tag: 'Belfast, UK',        caption: 'Technology Leadership Engagement · UK',                    pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-belfast-uk-6.jpg',      alt: 'Ramkumar P at a leadership forum in Belfast, UK',               tag: 'Belfast, UK',        caption: 'Leadership Forum · Belfast, UK',                           pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-belfast-uk-11.jpg',     alt: 'Ramkumar P at a technology event in Belfast, United Kingdom',   tag: 'Belfast, UK',        caption: 'Technology Event · Belfast, United Kingdom',               pos: 'center top'    },
+  { type: 'img',   src: '/ramkumar-p-pes-university.jpg',    alt: 'Ramkumar P at PES University, Bangalore',                       tag: 'PES University',     caption: 'M.Tech Data Science & Machine Learning · Bangalore',       pos: 'center center' },
+  { type: 'video', src: '/ramkumar-p-pes-university.mp4',    alt: 'Ramkumar P — PES University Bangalore',                         tag: 'PES University',     caption: 'M.Tech Research · Bangalore, India',                       pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-amazon-bangalore.jpg',  alt: 'Ramkumar P at Amazon offices, Bangalore',                       tag: 'Amazon · Bangalore', caption: 'Technology Leadership · Amazon · Bangalore, India',         pos: 'center center' },
+  { type: 'img',   src: '/ramkumar-p-sonata-software.jpg',   alt: 'Ramkumar P at Sonata Software',                                 tag: 'Sonata Software',    caption: 'Enterprise Architecture & Cloud Delivery',                 pos: 'center top'    },
 ];
 
 const N = items.length;
@@ -106,6 +100,7 @@ export default function PhotoCarousel() {
                     ref={videoRef}
                     src={item.src}
                     className={styles.media}
+                    style={{ objectPosition: item.pos }}
                     autoPlay muted loop playsInline
                     poster="/ramkumar-p-pes-university.jpg"
                   />
@@ -114,6 +109,7 @@ export default function PhotoCarousel() {
                     src={item.src}
                     alt={item.alt}
                     className={styles.media}
+                    style={{ objectPosition: item.pos }}
                     draggable={false}
                   />
                 )}
