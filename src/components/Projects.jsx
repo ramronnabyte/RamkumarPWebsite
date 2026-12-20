@@ -8,7 +8,7 @@ const projects = [
     color: '#0ea5e9',
     bg: 'rgba(14,165,233,0.1)',
     badges: [{ label: 'Live', color: '#10b981' }, { label: 'AI Platform', color: '#0ea5e9' }],
-    title: 'RamVector — Enterprise RAG AI Assistant Platform',
+    title: 'RamVector: Enterprise RAG AI Assistant Platform',
     desc: 'Full-stack RAG AI assistant with React front-end, Python FastAPI back-end. 7-service microservices system (API Gateway, Steer, Skill, Auth, AI Orchestrator, Document, Notification) on PostgreSQL 16, Redis 7, and RabbitMQ 3.13.',
     impact: [
       { value: 'Live',   label: 'Production' },
@@ -72,7 +72,7 @@ export default function Projects() {
           <span className="section-label">Projects & Publications</span>
           <h2 className="section-title">Architecture in <span>Production</span></h2>
           <p className="section-sub">
-            From enterprise AI platforms to peer-reviewed research — every project
+            From enterprise AI platforms to peer-reviewed research, every project
             delivers measurable outcomes.
           </p>
         </div>

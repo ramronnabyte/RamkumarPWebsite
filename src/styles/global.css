@@ -1,41 +1,48 @@
 /* ============================================================
    DESIGN SYSTEM — ramkumarp.in
-   Executive Light Theme · Deep Navy · Sky Blue · Clean White
+   Brand: Ramkumar P · Navy #0B1F44 · Gold #D4AF37 · Premium Corporate
    ============================================================ */
 
 :root {
-  /* ── Colors ─────────────────────────────────────────────── */
-  --bg-base:       #ffffff;
-  --bg-surface:    #f8fafc;
+  /* ── Brand Colors (from brand guide) ────────────────────── */
+  --bg-base:       #F5F7FA;
+  --bg-surface:    #eef1f6;
   --bg-card:       #ffffff;
-  --bg-hover:      #f1f5f9;
+  --bg-hover:      #edf0f5;
 
-  --navy:          #1e3a5f;
-  --navy-light:    #2d5282;
-  --navy-muted:    #3b6998;
-  --sky:           #0ea5e9;
-  --sky-light:     #38bdf8;
-  --sky-soft:      #e0f2fe;
+  --navy:          #0B1F44;
+  --navy-light:    #162d61;
+  --navy-muted:    #243d72;
+  --sky:           #2563eb;
+  --sky-light:     #3b82f6;
+  --sky-soft:      rgba(37,99,235,0.08);
 
-  --text-primary:  #0f172a;
-  --text-secondary:#334155;
-  --text-muted:    #64748b;
-  --text-faint:    #94a3b8;
+  --gold:          #D4AF37;
+  --gold-light:    #e0c45a;
+  --gold-soft:     rgba(212,175,55,0.1);
+  --gold-border:   rgba(212,175,55,0.3);
 
-  --border:        #e2e8f0;
-  --border-strong: #cbd5e1;
-  --divider:       #f1f5f9;
+  --text-primary:  #0B1F44;
+  --text-secondary:#1e3a5f;
+  --text-muted:    #4b5a72;
+  --text-faint:    #8899b4;
 
-  --accent:        #1e3a5f;
-  --accent-sky:    #0ea5e9;
-  --accent-indigo: #6366f1;
-  --accent-emerald:#10b981;
-  --accent-amber:  #f59e0b;
-  --accent-rose:   #f43f5e;
+  --border:        #dde2ec;
+  --border-strong: #c8d0de;
+  --divider:       #eef1f6;
 
-  /* ── Typography ─────────────────────────────────────────── */
+  --accent:        #0B1F44;
+  --accent-gold:   #D4AF37;
+  --accent-sky:    #2563eb;
+  --accent-indigo: #4f46e5;
+  --accent-emerald:#059669;
+  --accent-amber:  #d97706;
+  --accent-rose:   #e11d48;
+
+  /* ── Typography (brand: Montserrat headings, Inter body) ── */
   --font-sans:    'Inter', system-ui, -apple-system, sans-serif;
-  --font-display: 'Playfair Display', Georgia, serif;
+  --font-display: 'Montserrat', 'Playfair Display', Georgia, serif;
+  --font-serif:   'Playfair Display', Georgia, serif;
   --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
 
   --text-xs:   0.75rem;
@@ -115,27 +122,30 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .section-label {
   display: inline-block;
   font-size: var(--text-xs);
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--accent-sky);
-  background: var(--sky-soft);
-  padding: 0.3rem 0.8rem;
+  color: var(--gold);
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  padding: 0.3rem 0.9rem;
   border-radius: var(--radius-full);
   margin-bottom: var(--space-4);
+  font-family: var(--font-display);
 }
 
 .section-title {
   font-size: clamp(1.75rem, 3vw + 1rem, 2.75rem);
   font-weight: 800;
-  color: var(--text-primary);
+  color: var(--navy);
   line-height: 1.15;
   margin-bottom: var(--space-4);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+  font-family: var(--font-display);
 }
 
 .section-title span {
-  color: var(--navy);
+  color: var(--gold);
   position: relative;
 }
 

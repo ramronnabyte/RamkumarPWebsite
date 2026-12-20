@@ -35,7 +35,7 @@ export default function About() {
             <h2 className="section-title">Architecting <span>AI-Driven</span> Enterprise Transformation</h2>
 
             <p className={styles.bio}>
-              <strong>Ganapathi Ramkumar Palanivelu</strong> is an Enterprise AI Architect with 14+ years designing
+              <strong>Ramkumar P</strong> is an Enterprise AI Architect with 14+ years designing
               and delivering scalable AI platforms, multi-cloud architectures, and enterprise transformation
               programmes. Currently leading AI-driven engineering automation across CAD/PLM platforms
               with the President and senior leadership at Creative Synergies Group.
@@ -63,9 +63,9 @@ export default function About() {
           <div className={`${styles.right} fade-up`}>
             <div className={styles.profileCard}>
               <div className={styles.profileHeader}>
-                <div className={styles.profileAvatar}>GRP</div>
+                <div className={styles.profileAvatar}>RP</div>
                 <div>
-                  <div className={styles.profileName}>Ganapathi Ramkumar</div>
+                  <div className={styles.profileName}>Ramkumar P</div>
                   <div className={styles.profileRole}>AI Architect · Enterprise Architect</div>
                   <div className={styles.profileLocation}>Bangalore, India</div>
                 </div>
@@ -91,8 +91,9 @@ export default function About() {
                 ))}
               </div>
               <div className={styles.profileFooter}>
-                <span className={styles.openBadge}>
-                  <span className={styles.openDot} /> Open to new opportunities
+                <span className={styles.currentBadge}>
+                  <span className={styles.currentDot} />
+                  <span>AI Architect · Creative Synergies Group</span>
                 </span>
               </div>
             </div>

@@ -129,8 +129,8 @@
   font-size: 0.72rem;
   font-weight: 700;
   color: var(--navy);
-  background: rgba(30,58,95,0.08);
-  border: 1.5px solid rgba(30,58,95,0.18);
+  background: var(--gold-soft);
+  border: 1.5px solid var(--gold-border);
   padding: 0.18rem 0.55rem;
   border-radius: 5px;
   letter-spacing: 0.03em;
@@ -141,26 +141,26 @@
   border-top: 1px solid var(--border);
 }
 
-.openBadge {
+.currentBadge {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--accent-emerald);
+  font-weight: 600;
+  color: var(--navy);
 }
 
-.openDot {
+.currentDot {
   width: 7px; height: 7px;
   border-radius: 50%;
-  background: var(--accent-emerald);
-  box-shadow: 0 0 0 2px rgba(16,185,129,0.25);
-  animation: pulse 2s infinite;
+  background: var(--gold);
+  box-shadow: 0 0 0 2px var(--gold-border);
+  animation: pulse 2.5s infinite;
   flex-shrink: 0;
 }
 @keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 2px rgba(16,185,129,0.25); }
-  50%       { box-shadow: 0 0 0 5px rgba(16,185,129,0.1); }
+  0%, 100% { box-shadow: 0 0 0 2px var(--gold-border); }
+  50%       { box-shadow: 0 0 0 5px var(--gold-soft); }
 }
 
 @media (max-width: 900px) {

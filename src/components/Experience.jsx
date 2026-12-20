@@ -11,59 +11,9 @@ const experiences = [
     current: true,
     color: '#0ea5e9',
     bullets: [
-      'Spearheading AI transformation with the President, VP, AVP, GM and AGM across 5 business units, guiding 200+ engineers through a phased AI roadmap (Discover → Prioritise → MVP → Scale).',
-      'Reduced engineering effort from ~1 day to ~5 minutes by converting legacy VB/C# macros into AI-driven automation across CAD/PLM platforms (Autodesk Inventor, Vault, Siemens UG NX).',
-      'Designed a CAD → Drawing → FBOM traceability pipeline with engineering-criticality scoring (P0–P3) and Graph + RAG knowledge model for change-impact analysis.',
-      'Automated welding, hole fastening and interference validation using hybrid RAG, ML-derived deterministic rules, deep learning and NLP.',
-      'Established AI governance and security standards (Zero Trust, NIST AI RMF, ISO/IEC 42001) to scale AI safely across all business units.',
-    ],
-  },
-  {
-    company: 'Sonata Software',
-    location: 'Bangalore, India · Onsite: Belfast, UK',
-    role: 'Lead Digital Engineer, Solution Architect',
-    dates: 'Feb 2022 – May 2026',
-    current: false,
-    color: '#6366f1',
-    bullets: [
-      'Architected production GenAI platform using Claude Sonnet/Haiku (AWS Bedrock) and Azure OpenAI Service, accelerating WinForms-to-React modernisation by 60% impacting 1,000+ enterprise users.',
-      'Designed end-to-end RAG architecture: chunking strategy, vector store selection, retrieval evaluation pipeline, and hallucination-mitigation layer using pgvector and LangChain.',
-      'Established AI governance framework covering responsible-AI controls, model access policies, and audit logging for a UK financial services client.',
-      'Led 1,000+ Windows Server migration (2012 → 2019) with zero downtime, coordinating a 15-engineer cross-functional team; received formal client appreciation from Infosys.',
-      'Modernised CI/CD from TeamCity to GitHub Actions; orchestrated GCP-to-Azure migration with Zero Trust IAM.',
-    ],
-  },
-  {
-    company: 'TE Connectivity',
-    location: 'Bangalore, India',
-    role: 'Senior Application Developer',
-    dates: 'Nov 2020 – Feb 2022',
-    current: false,
-    color: '#f59e0b',
-    bullets: [
-      'Engineered enterprise project tracking platform with multi-feed data pipeline processing, reducing reporting latency for global operations teams.',
-    ],
-  },
-  {
-    company: 'Khusheim Industrial Equipment',
-    location: 'Bangalore, India · Onsite: Dammam, Saudi Arabia',
-    role: 'Senior Application Developer',
-    dates: 'Aug 2017 – Nov 2020',
-    current: false,
-    color: '#ec4899',
-    bullets: [
-      'Delivered full-cycle ERP implementation (Trio ERP), managing direct C-suite stakeholder engagement across Saudi Arabia operations.',
-    ],
-  },
-  {
-    company: 'Unisys',
-    location: 'Bangalore, India',
-    role: 'Senior Application Developer',
-    dates: 'May 2017 – Aug 2017',
-    current: false,
-    color: '#10b981',
-    bullets: [
-      'Delivered RPA and chatbot automation solutions on CI/CD pipelines, reducing manual processing effort across enterprise operations.',
+      'Leading enterprise AI transformation across 5 business units, working directly with executive leadership to deliver a phased AI adoption roadmap from discovery through production scale for 200+ engineers.',
+      'Built AI-driven automation for CAD/PLM engineering workflows on Autodesk Inventor and Siemens UG NX, compressing multi-hour engineering cycles to minutes.',
+      'Architected AI governance standards aligned with NIST AI RMF and ISO/IEC 42001, enabling safe and scalable AI deployment across the organisation.',
     ],
   },
 ];
@@ -124,11 +74,13 @@ export default function Experience() {
         </div>
 
         <div className={`${styles.earlier} fade-up`}>
-          <strong>Earlier Roles: </strong>
-          Application Developer, Cognizant (CTS), Chennai (Apr 2016 – Feb 2017) ·
-          Software Engineer, Volen Software Services, Bangalore (Mar 2015 – Nov 2015) ·
-          Software Engineer, HSR Industrial Consultants, Bangalore (Jul 2014 – Feb 2015) ·
-          Analyst, Zenta, Chennai (Dec 2011 – Jun 2014)
+          <strong>Previous Roles: </strong>
+          Lead Digital Engineer and Solution Architect, Sonata Software, Bangalore / Belfast, UK (2022–2026) ·
+          Senior Application Developer, TE Connectivity, Bangalore (2020–2022) ·
+          Senior Application Developer, Khusheim Industrial Equipment, Saudi Arabia (2017–2020) ·
+          Senior Application Developer, Unisys, Bangalore (2017) ·
+          Application Developer, Cognizant, Chennai (2016–2017) ·
+          Software Engineer, Volen Software Services, Bangalore (2015)
         </div>
       </div>
     </section>

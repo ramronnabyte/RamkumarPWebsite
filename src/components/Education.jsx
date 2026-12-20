@@ -19,7 +19,7 @@ const degrees = [
     status: 'In Progress',
     color: '#ec4899',
     barColor: 'linear-gradient(90deg, #ec4899, #f472b6)',
-    desc: 'Doctoral research in AI — focusing on enterprise AI systems, agentic architectures, and responsible AI frameworks.',
+    desc: 'Doctoral research in AI, focusing on enterprise AI systems, agentic architectures, and responsible AI frameworks.',
   },
   {
     degree: 'CTO Leadership Programme',
@@ -60,7 +60,7 @@ export default function Education() {
           <span className="section-label">Education</span>
           <h2 className="section-title">Academic <span>Foundations & Future</span></h2>
           <p className="section-sub">
-            From B.Tech to DBA — combining business leadership, data science,
+            From B.Tech to DBA, combining business leadership, data science,
             and technology engineering for the decade ahead.
           </p>
         </div>

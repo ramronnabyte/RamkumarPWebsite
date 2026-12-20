@@ -13,18 +13,18 @@ const contactLinks = [
   { icon: ExternalLink,color: '#a6ce39', bg: 'rgba(166,206,57,0.12)',label: 'ORCID',        value: '0009-0006-9439-5067',          href: 'https://orcid.org/0009-0006-9439-5067', ext: true },
 ];
 
-const roles = [
-  'Chief Architect / VP of Architecture',
-  'Principal AI Architect (GenAI / LLM Platforms)',
-  'Enterprise Architecture Lead or Director',
-  'VP Engineering / Head of Architecture',
-  'Strategic Advisory & Pre-Sales Architecture',
+const engagements = [
+  'Enterprise AI strategy advisory & board consulting',
+  'Conference keynotes & enterprise AI workshops',
+  'Joint AI research & PhD academic partnerships',
+  'Zenodo publications & open-source collaboration',
+  'Guest lectures & university AI curriculum input',
 ];
 
 const tracks = [
-  { label: 'Full-Time Roles',    desc: 'Open to senior AI/Enterprise Architect and leadership positions globally.',   color: '#0ea5e9' },
-  { label: 'Advisory / Board',   desc: 'Strategic advisory engagements, board technology roles, and CTO-level mentoring.', color: '#6366f1' },
-  { label: 'Speaking / Research',desc: 'Conference talks, enterprise AI workshops, and collaborative research projects.', color: '#10b981' },
+  { label: 'Advisory & Consulting', desc: 'Strategic AI and enterprise architecture advisory, board technology roles, and CTO-level mentoring.', color: '#D4AF37' },
+  { label: 'Speaking & Workshops',  desc: 'Conference keynotes, enterprise AI workshops, panel discussions, and university guest lectures.', color: '#4f46e5' },
+  { label: 'Research Collaboration',desc: 'Joint AI research, PhD collaborations, Zenodo publications, and academic partnerships.', color: '#059669' },
 ];
 
 export default function Contact() {
@@ -42,13 +42,13 @@ export default function Contact() {
           <div className={`${styles.left} fade-up`}>
             <div className={styles.availability}>
               <span className={styles.availDot} />
-              Open to new opportunities
+              AI Architect · Creative Synergies Group · Bangalore
             </div>
 
             <p className={styles.intro}>
-              Whether you're evaluating architecture leadership for an AI transformation programme,
-              building a GenAI platform from the ground up, or seeking advisory expertise —
-              let's start a conversation.
+              Currently building enterprise AI transformation at Creative Synergies Group.
+              Available for strategic advisory engagements, conference speaking, research
+              collaborations, and academic partnerships. Let's connect.
             </p>
 
             <div className={styles.tracks}>
@@ -88,11 +88,11 @@ export default function Contact() {
           <div className={`${styles.right} fade-up`}>
             <div className={styles.ctaCard}>
               <div className={styles.ctaHeader}>
-                <div className={styles.ctaTitle}>Target Roles</div>
-                <div className={styles.ctaSub}>Actively considering opportunities in:</div>
+                <div className={styles.ctaTitle}>Advisory & Collaboration</div>
+                <div className={styles.ctaSub}>Open to engaging on:</div>
               </div>
               <div className={styles.roles}>
-                {roles.map(r => (
+                {engagements.map(r => (
                   <div key={r} className={styles.role}>
                     <span className={styles.roleDot} />
                     {r}

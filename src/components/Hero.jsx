@@ -32,13 +32,11 @@ export default function Hero() {
           </div>
 
           <h1 className={styles.name}>
-            Ganapathi<br />
-            <span className={styles.nameAccent}>Ramkumar</span><br />
-            Palanivelu
+            <span className={styles.nameAccent}>Ramkumar P</span>
           </h1>
 
           <p className={styles.manifesto}>
-            Engineering the <strong>intelligence layer of the enterprise</strong> — from RAG pipelines
+            Engineering the <strong>intelligence layer of the enterprise</strong>: from RAG pipelines
             and multi-agent systems to TOGAF-aligned cloud architectures that convert
             AI investments into measurable business value.
           </p>
@@ -78,12 +76,12 @@ export default function Hero() {
           <div className={styles.heroImgWrap}>
             <img
               src="/hero-profile.png"
-              alt="Ganapathi Ramkumar Palanivelu at IIM Lucknow"
+              alt="Ramkumar P at IIM Lucknow CTO Programme"
               className={styles.heroImg}
             />
             <div className={styles.badge1}>
               <span className={styles.badgeDot} />
-              Open to Opportunities
+              AI Architect · CSG
             </div>
             <div className={styles.badge2}>
               <strong>14+</strong> Yrs

@@ -30,7 +30,7 @@ export default function Footer() {
           <div className={styles.brand}>
             <div className={styles.logoRow}>
               <div className={styles.logoMark}>R</div>
-              <span className={styles.logoText}>Ramkumar Palanivelu</span>
+              <span className={styles.logoText}>Ramkumar P</span>
             </div>
             <p className={styles.tagline}>
               AI Architect · Enterprise Architect · Technology Strategist
@@ -47,7 +47,7 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <span className={styles.copy}>
-            © {new Date().getFullYear()} Ganapathi Ramkumar Palanivelu · ramkumarp.in
+            © {new Date().getFullYear()} Ramkumar P · ramkumarp.in
           </span>
           <div className={styles.socials}>
             {socials.map(s => (
