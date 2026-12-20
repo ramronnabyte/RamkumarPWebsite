@@ -1,0 +1,12 @@
+.bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%);
+  z-index: 9999;
+  transition: width 80ms linear;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.6), 0 0 4px rgba(212, 175, 55, 0.3);
+  pointer-events: none;
+  border-radius: 0 2px 2px 0;
+}

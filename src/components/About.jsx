@@ -30,7 +30,7 @@ export default function About() {
     <section className="section" id="about" ref={ref}>
       <div className="container">
         <div className={styles.inner}>
-          <div className={`${styles.left} fade-up`}>
+          <div className={`${styles.left} fade-left`}>
             <span className="section-label">About Me</span>
             <h2 className="section-title">Architecting <span>AI-Driven</span> Enterprise Transformation</h2>
 
@@ -60,7 +60,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className={`${styles.right} fade-up`}>
+          <div className={`${styles.right} fade-right`}>
             <div className={styles.profileCard}>
               <div className={styles.profileHeader}>
                 <div className={styles.profileAvatar}>RP</div>

@@ -97,7 +97,7 @@ export default function Projects() {
 
         <div className={styles.grid}>
           {projects.map(p => (
-            <div key={p.title} className={`${styles.card} ${p.featured ? styles.featured : ''} fade-up`}>
+            <div key={p.title} className={`${styles.card} ${p.featured ? styles.featured : ''} scale-in`}>
               <div className={styles.cardTop}>
                 <div className={styles.iconWrap} style={{ background: p.bg, color: p.color }}>
                   <p.icon size={20} />

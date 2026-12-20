@@ -38,7 +38,7 @@ export default function Leadership() {
           <div className={styles.left}>
             <div className={styles.pillars}>
               {pillars.map(p => (
-                <div key={p.num} className={`${styles.pillar} fade-up`}>
+                <div key={p.num} className={`${styles.pillar} fade-left`}>
                   <span className={styles.pillarNum}>{p.num}</span>
                   <div>
                     <div className={styles.pillarTitle}>{p.title}</div>
@@ -50,7 +50,7 @@ export default function Leadership() {
           </div>
 
           <div className={styles.right}>
-            <div className={`${styles.quoteBlock} fade-up`}>
+            <div className={`${styles.quoteBlock} fade-right`}>
               <div className={styles.quoteIcon}>"</div>
               <p className={styles.quote}>
                 The role of an enterprise architect is not to control technology decisions;
@@ -62,7 +62,7 @@ export default function Leadership() {
 
             <div className={styles.approach}>
               {approach.map(a => (
-                <div key={a.title} className={`${styles.approachItem} fade-up`}>
+                <div key={a.title} className={`${styles.approachItem} fade-right`}>
                   <div className={styles.approachIcon} style={{ background: a.bg, color: a.color }}>
                     <a.icon size={15} />
                   </div>

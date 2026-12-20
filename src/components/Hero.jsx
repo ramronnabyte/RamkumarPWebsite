@@ -1,13 +1,41 @@
+import { useEffect, useState } from 'react';
 import { ArrowRight, Mail } from 'lucide-react';
 import { motion } from 'framer-motion';
 import styles from './Hero.module.css';
 
-const stats = [
-  { value: '14+',   label: 'Years Experience' },
-  { value: '1,000+',label: 'Enterprise Users' },
-  { value: '60%',   label: 'Delivery Acceleration' },
-  { value: '200+',  label: 'Engineers Guided' },
+const statConfigs = [
+  { num: 14,   suffix: '+',  fmt: null,                    label: 'Years Experience' },
+  { num: 1000, suffix: '+',  fmt: (n) => n >= 1000 ? '1,000' : String(n), label: 'Enterprise Users' },
+  { num: 60,   suffix: '%',  fmt: null,                    label: 'Delivery Acceleration' },
+  { num: 200,  suffix: '+',  fmt: null,                    label: 'Engineers Guided' },
 ];
+
+function StatCounter({ num, suffix, fmt, label, delay }) {
+  const [count, setCount] = useState(0);
+  useEffect(() => {
+    const duration = 1800;
+    let raf;
+    const timer = setTimeout(() => {
+      const start = performance.now();
+      const step = (now) => {
+        const p = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        const val = p < 1 ? Math.floor(eased * num) : num;
+        setCount(val);
+        if (p < 1) raf = requestAnimationFrame(step);
+      };
+      raf = requestAnimationFrame(step);
+    }, 700 + delay);
+    return () => { clearTimeout(timer); cancelAnimationFrame(raf); };
+  }, [num, delay]);
+  const display = fmt ? fmt(count) : count;
+  return (
+    <div className={styles.stat}>
+      <span className={styles.statValue}>{display}{suffix}</span>
+      <span className={styles.statLabel}>{label}</span>
+    </div>
+  );
+}
 
 const tags = ['AI Architect', 'Enterprise Architect', 'Technology Strategist', 'DBA Candidate', 'PhD (AI) Researcher'];
 
@@ -98,11 +126,8 @@ export default function Hero() {
       <div className={styles.statsBar}>
         <div className="container">
           <div className={styles.stats}>
-            {stats.map(s => (
-              <div key={s.label} className={styles.stat}>
-                <span className={styles.statValue}>{s.value}</span>
-                <span className={styles.statLabel}>{s.label}</span>
-              </div>
+            {statConfigs.map((s, i) => (
+              <StatCounter key={s.label} {...s} delay={i * 120} />
             ))}
           </div>
         </div>
