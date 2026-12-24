@@ -64,10 +64,11 @@ export default function Navbar({ onFrameworks }) {
           ))}
         </nav>
 
-        {/* Frameworks quick-launch */}
-        <button
+        {/* Frameworks quick-launch — href makes it crawlable; onClick keeps SPA behaviour */}
+        <a
+          href="/frameworks"
           className={styles.frameworksBtn}
-          onClick={() => { setOpen(false); onFrameworks?.(); }}
+          onClick={(e) => { e.preventDefault(); setOpen(false); onFrameworks?.(); }}
           title="69 CTO360 Frameworks"
         >
           <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
@@ -77,7 +78,7 @@ export default function Navbar({ onFrameworks }) {
             <rect x="7.5" y="7.5" width="5" height="5" rx="1.2" stroke="currentColor" strokeWidth="1.2"/>
           </svg>
           Frameworks
-        </button>
+        </a>
 
         {/* Current role badge */}
         <div className={styles.roleChip}>

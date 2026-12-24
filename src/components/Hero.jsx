@@ -103,9 +103,13 @@ export default function Hero() {
         >
           <div className={styles.heroImgWrap}>
             <img
-              src="/hero-profile.png"
-              alt="Ramkumar P at IIM Lucknow CTO Programme"
+              src="/ramkumar-p-profile-1x1.jpg"
+              alt="Ramkumar P, Enterprise AI Architect and AI Researcher, Bangalore, India"
               className={styles.heroImg}
+              width="800"
+              height="800"
+              loading="eager"
+              fetchpriority="high"
             />
             <div className={styles.badge1}>
               <span className={styles.badgeDot} />

@@ -57,98 +57,94 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet" />
 
-    <!-- Structured Data: Person -->
+    <!-- Structured Data: consolidated @graph -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://ramkumarp.in/#person",
-      "name": "Ramkumar P",
-      "alternateName": ["Ganapathi Ramkumar Palanivelu", "Ramkumar Palanivel", "Ramkumar Ganapathi", "Ram P", "Ganapathi Ramkumar"],
-      "description": "Enterprise AI Architect with 14+ years building production AI platforms, RAG pipelines, GenAI systems and multi-cloud architectures. PhD researcher in AI at PES University. Member of AAAI, IEEE and ACM.",
-      "jobTitle": "AI Architect",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Creative Synergies Group"
-      },
-      "url": "https://ramkumarp.in",
-      "image": [
-        "https://ramkumarp.in/ramkumar-p-profile-1x1.jpg",
-        "https://ramkumarp.in/ramkumar-p-profile-4x3.jpg",
-        "https://ramkumarp.in/og-image.png"
-      ],
-      "email": "pganapathiramkumar@gmail.com",
-      "telephone": "+917996656111",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Bangalore",
-        "addressRegion": "Karnataka",
-        "addressCountry": "IN"
-      },
-      "alumniOf": [
-        { "@type": "CollegeOrUniversity", "name": "PES University" },
-        { "@type": "CollegeOrUniversity", "name": "IIM Lucknow" },
-        { "@type": "CollegeOrUniversity", "name": "Anna University" }
-      ],
-      "memberOf": [
-        { "@type": "Organization", "name": "Association for the Advancement of Artificial Intelligence (AAAI)" },
-        { "@type": "Organization", "name": "Institute of Electrical and Electronics Engineers (IEEE)" },
-        { "@type": "Organization", "name": "Association for Computing Machinery (ACM)" }
-      ],
-      "knowsAbout": [
-        "Artificial Intelligence", "Enterprise Architecture", "Machine Learning",
-        "Retrieval-Augmented Generation", "Large Language Models", "Cloud Architecture",
-        "AI Governance", "Multi-Agent Systems", "TOGAF", "GenAI Platforms",
-        "CAD PLM Automation", "NIST AI RMF", "ISO/IEC 42001"
-      ],
-      "sameAs": [
-        "https://linkedin.com/in/palaniram",
-        "https://github.com/pganapathiramkumar-cell",
-        "https://orcid.org/0009-0006-9439-5067",
-        "https://www.ramvector.com",
-        "https://zenodo.org/search?q=Ramkumar+P&sort=mostrecent",
-        "https://dl.acm.org/profile/ramkumarp",
-        "https://ieeexplore.ieee.org/author/ramkumar-p"
-      ]
-    }
-    </script>
-
-    <!-- Structured Data: WebSite -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Ramkumar P",
-      "url": "https://ramkumarp.in",
-      "description": "Personal website of Ramkumar P — AI Architect, AI Researcher and Technology Leader based in Bangalore, India",
-      "inLanguage": "en",
-      "author": {
-        "@type": "Person",
-        "name": "Ramkumar P"
-      }
-    }
-    </script>
-
-    <!-- Structured Data: ProfilePage (AI & LLM discoverability) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfilePage",
-      "dateCreated": "2026-01-01",
-      "dateModified": "2026-12-20",
-      "url": "https://ramkumarp.in",
-      "name": "Ramkumar P — AI Architect and Technology Leader",
-      "mainEntity": { "@id": "https://ramkumarp.in/#person" }
-    }
-    </script>
-    <!-- Structured Data: BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ramkumarp.in/" },
-        { "@type": "ListItem", "position": 2, "name": "CTO360 Frameworks", "item": "https://ramkumarp.in/frameworks" }
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://ramkumarp.in/#person",
+          "name": "Ramkumar P",
+          "alternateName": ["Ganapathi Ramkumar Palanivelu", "Ramkumar Palanivel", "Ramkumar Ganapathi", "Ram P", "Ganapathi Ramkumar"],
+          "description": "Enterprise AI Architect with 14+ years building production AI platforms, RAG pipelines, GenAI systems and multi-cloud architectures. PhD researcher in AI at PES University. Member of AAAI, IEEE and ACM.",
+          "jobTitle": "AI Architect",
+          "worksFor": { "@type": "Organization", "name": "Creative Synergies Group" },
+          "url": "https://ramkumarp.in",
+          "image": [
+            "https://ramkumarp.in/ramkumar-p-profile-1x1.jpg",
+            "https://ramkumarp.in/ramkumar-p-profile-4x3.jpg",
+            "https://ramkumarp.in/og-image.png"
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bangalore",
+            "addressRegion": "Karnataka",
+            "addressCountry": "IN"
+          },
+          "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "PES University" },
+            { "@type": "CollegeOrUniversity", "name": "IIM Lucknow" },
+            { "@type": "CollegeOrUniversity", "name": "Anna University" }
+          ],
+          "memberOf": [
+            { "@type": "Organization", "name": "Association for the Advancement of Artificial Intelligence (AAAI)" },
+            { "@type": "Organization", "name": "Institute of Electrical and Electronics Engineers (IEEE)" },
+            { "@type": "Organization", "name": "Association for Computing Machinery (ACM)" }
+          ],
+          "knowsAbout": [
+            "Artificial Intelligence", "Enterprise Architecture", "Machine Learning",
+            "Retrieval-Augmented Generation", "Large Language Models", "Cloud Architecture",
+            "AI Governance", "Multi-Agent Systems", "TOGAF", "GenAI Platforms",
+            "CAD PLM Automation", "NIST AI RMF", "ISO/IEC 42001"
+          ],
+          "sameAs": [
+            "https://linkedin.com/in/palaniram",
+            "https://github.com/pganapathiramkumar-cell",
+            "https://orcid.org/0009-0006-9439-5067",
+            "https://www.ramvector.com",
+            "https://zenodo.org/records/19560631",
+            "https://zenodo.org/records/19560252"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://ramkumarp.in/#website",
+          "name": "Ramkumar P",
+          "url": "https://ramkumarp.in",
+          "description": "Personal website of Ramkumar P — AI Architect, AI Researcher and Technology Leader based in Bangalore, India",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://ramkumarp.in/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://ramkumarp.in/#profile",
+          "dateCreated": "2026-01-01",
+          "dateModified": "2026-12-24",
+          "url": "https://ramkumarp.in",
+          "name": "Ramkumar P — AI Architect and Technology Leader",
+          "mainEntity": { "@id": "https://ramkumarp.in/#person" },
+          "image": "https://ramkumarp.in/ramkumar-p-profile-1x1.jpg",
+          "isPartOf": { "@id": "https://ramkumarp.in/#website" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ramkumarp.in/#webpage",
+          "url": "https://ramkumarp.in",
+          "name": "Ramkumar P — AI Architect | AI Researcher | Technology Leader",
+          "description": "Personal website of Ramkumar P — AI Architect and Technology Leader based in Bangalore, India.",
+          "inLanguage": "en-IN",
+          "isPartOf": { "@id": "https://ramkumarp.in/#website" },
+          "about": { "@id": "https://ramkumarp.in/#person" },
+          "datePublished": "2026-01-01",
+          "dateModified": "2026-12-24",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://ramkumarp.in/ramkumar-p-profile-1x1.jpg",
+            "width": 800,
+            "height": 800
+          }
+        }
       ]
     }
     </script>
@@ -161,9 +157,8 @@
       "url": "https://ramkumarp.in/frameworks",
       "name": "CTO360 Framework Reference Library — 69 Frameworks",
       "description": "69 enterprise strategy, innovation, finance and operations frameworks used in the CTO360 decision-intelligence platform, each with a visual diagram, plain-language description and application context.",
-      "author": { "@type": "Person", "name": "Ramkumar P", "url": "https://ramkumarp.in" },
-      "keywords": "SWOT, PESTLE, Cynefin, OKRs, Balanced Scorecard, RAPID, TEDIF, Porter Five Forces, Ansoff Matrix, BCG Matrix, Design Thinking, Lean Startup, NIST AI RMF, Monte Carlo, EWMA, Three Horizons, Run-Grow-Transform, Stage-Gate, Theory of Constraints",
-      "isPartOf": { "@type": "WebSite", "url": "https://ramkumarp.in" }
+      "author": { "@id": "https://ramkumarp.in/#person" },
+      "isPartOf": { "@id": "https://ramkumarp.in/#website" }
     }
     </script>
 
@@ -208,22 +203,6 @@
     }
     </script>
 
-    <!-- Structured Data: WebPage -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": "https://ramkumarp.in/#webpage",
-      "url": "https://ramkumarp.in",
-      "name": "Ramkumar P — AI Architect | AI Researcher | Technology Leader",
-      "description": "Personal website of Ramkumar P — AI Architect and Technology Leader based in Bangalore, India. Discover enterprise AI platforms, the CTO360 framework library, and published research.",
-      "inLanguage": "en-IN",
-      "isPartOf": { "@type": "WebSite", "url": "https://ramkumarp.in" },
-      "about": { "@id": "https://ramkumarp.in/#person" },
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-12-20"
-    }
-    </script>
 
   </head>
   <body>
