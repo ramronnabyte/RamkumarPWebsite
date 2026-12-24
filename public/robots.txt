@@ -10,11 +10,13 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-User-agent: GPTBot
-Allow: /
-
+# OAI-SearchBot: ChatGPT Search discovery — allowed
 User-agent: OAI-SearchBot
 Allow: /
+
+# GPTBot: OpenAI training — disallowed
+User-agent: GPTBot
+Disallow: /
 
 User-agent: PerplexityBot
 Allow: /
