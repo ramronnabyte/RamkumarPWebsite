@@ -64,9 +64,13 @@ export default function About() {
             <div className={styles.profileCard}>
               <div className={styles.profileHeader}>
                 <img
-                  src="/ramkumar-p-iim-lucknow-cto.jpg"
-                  alt="Ramkumar P — AI Architect at IIM Lucknow CTO Programme"
+                  src="/ramkumar-p-profile-1x1.jpg"
+                  alt="Ramkumar P – Enterprise AI Architect and AI Researcher, Bangalore, India"
                   className={styles.profileAvatar}
+                  width="400"
+                  height="400"
+                  loading="eager"
+                  fetchpriority="high"
                 />
                 <div>
                   <div className={styles.profileName}>Ramkumar P</div>

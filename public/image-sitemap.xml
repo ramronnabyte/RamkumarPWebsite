@@ -6,14 +6,19 @@
   <url>
     <loc>https://ramkumarp.in/</loc>
     <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-profile-1x1.jpg</image:loc>
+      <image:title>Ramkumar P — Enterprise AI Architect, Bangalore India (1:1 portrait)</image:title>
+      <image:caption>Ramkumar P – Enterprise AI Architect and AI Researcher, Creative Synergies Group, Bangalore, India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ramkumarp.in/ramkumar-p-profile-4x3.jpg</image:loc>
+      <image:title>Ramkumar P — Enterprise AI Architect, Bangalore India (4:3 portrait)</image:title>
+      <image:caption>Ramkumar P – Enterprise AI Architect and AI Researcher, Bangalore, India</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ramkumarp.in/hero-profile.png</image:loc>
       <image:title>Ramkumar P — AI Architect and Technology Leader</image:title>
       <image:caption>Ramkumar P, AI Architect at Creative Synergies Group, Bangalore, India</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ramkumarp.in/ramkumar-p-profile.webp</image:loc>
-      <image:title>Ramkumar P — AI Architect Profile</image:title>
-      <image:caption>Ramkumar P — AI Architect, Technology Leader, PES University PhD Researcher</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ramkumarp.in/ramkumar-p-iim-lucknow-cto.jpg</image:loc>
