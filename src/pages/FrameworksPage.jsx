@@ -9,6 +9,25 @@ export default function FrameworksPage({ onBack }) {
   const [expanded, setExpanded] = useState(null);
   const searchRef = useRef(null);
 
+  // SEO: route-specific title and canonical
+  useEffect(() => {
+    const prevTitle = document.title;
+    const metaDesc  = document.querySelector('meta[name="description"]');
+    const prevDesc  = metaDesc?.getAttribute('content');
+    const canon     = document.querySelector('link[rel="canonical"]');
+    const prevCanon = canon?.getAttribute('href');
+
+    document.title = 'Ramkumar P — CTO360 Frameworks | 69 Enterprise AI Frameworks';
+    metaDesc?.setAttribute('content', "Ramkumar P's CTO360 Framework Reference Library — 69 enterprise strategy, AI governance, decision-making, risk and operations frameworks with visual diagrams. Includes TEDIF, SWOT, Cynefin, NIST AI RMF and 65 more.");
+    canon?.setAttribute('href', 'https://ramkumarp.in/frameworks');
+
+    return () => {
+      document.title = prevTitle;
+      metaDesc?.setAttribute('content', prevDesc);
+      canon?.setAttribute('href', prevCanon);
+    };
+  }, []);
+
   // keyboard shortcut: / to focus search
   useEffect(() => {
     const handler = (e) => {
@@ -175,7 +194,7 @@ export default function FrameworksPage({ onBack }) {
       </main>
 
       <footer className={styles.footer}>
-        <p>CTO360 · IIM Lucknow Executive Programme · Ramkumar Ganapathi Ramkumar</p>
+        <p>CTO360 · IIM Lucknow Executive Programme · Ramkumar P</p>
         <button className={styles.footerBack} onClick={onBack}>← Back to ramkumarp.in</button>
       </footer>
     </div>
