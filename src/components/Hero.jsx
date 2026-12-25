@@ -104,11 +104,11 @@ export default function Hero() {
           <div className={styles.heroImgWrap}>
             <figure className={styles.heroFigure}>
               <img
-                src="/ramkumar-p-profile-1x1.jpg"
-                alt="Ramkumar P, Enterprise AI Architect and AI Researcher, Bangalore, India"
+                src="/ramkumar-p-iim-lucknow-cto-campus-portrait.jpg"
+                alt="Ramkumar P, Enterprise AI Architect, at IIM Lucknow Executive CTO Programme campus"
                 className={styles.heroImg}
-                width="800"
-                height="800"
+                width="720"
+                height="720"
                 loading="eager"
                 fetchpriority="high"
               />

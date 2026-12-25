@@ -8,7 +8,6 @@ const items = [
   { type: 'img',   src: '/ramkumar-p-iim-lucknow-cto.jpg',  alt: 'Ramkumar P at IIM Lucknow Executive CTO Leadership Programme',  tag: 'IIM Lucknow',        caption: 'Executive CTO Leadership Programme · November 2026' },
   { type: 'img',   src: '/ramkumar-p-iim-cto-group.jpg',    alt: 'CTO Programme cohort at IIM Lucknow including Ramkumar P',      tag: 'IIM Lucknow',        caption: 'CTO Programme Cohort · November 2026' },
   { type: 'img',   src: '/ramkumar-p-belfast-uk-2.jpg',     alt: 'Ramkumar P in Belfast, United Kingdom',                         tag: 'Belfast, UK',        caption: 'Technology Leadership Engagement · UK' },
-  { type: 'img',   src: '/ramkumar-p-belfast-uk-6.jpg',     alt: 'Ramkumar P at a leadership forum in Belfast, UK',               tag: 'Belfast, UK',        caption: 'Leadership Forum · Belfast, UK' },
   { type: 'img',   src: '/ramkumar-p-belfast-uk-11.jpg',    alt: 'Ramkumar P at a technology event in Belfast, United Kingdom',   tag: 'Belfast, UK',        caption: 'Technology Event · Belfast, United Kingdom' },
   { type: 'img',   src: '/ramkumar-p-pes-university.jpg',   alt: 'Ramkumar P at PES University, Bangalore',                       tag: 'PES University',     caption: 'M.Tech Data Science & Machine Learning · Bangalore' },
   { type: 'video', src: '/ramkumar-p-pes-university.mp4',   alt: 'Ramkumar P — PES University Bangalore',                         tag: 'PES University',     caption: 'M.Tech Research · Bangalore, India',         poster: '/ramkumar-p-pes-university.jpg' },
