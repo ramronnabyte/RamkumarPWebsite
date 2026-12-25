@@ -69,13 +69,25 @@
   color: #fff;
 }
 
+.profileFigure {
+  margin: 0;
+  flex-shrink: 0;
+}
+
 .profileAvatar {
   width: 54px; height: 54px;
   border-radius: 50%;
   border: 2px solid rgba(255,255,255,0.3);
-  flex-shrink: 0;
   object-fit: cover;
   display: block;
+}
+
+.profileCaption {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .profileName { font-size: 1rem; font-weight: 700; margin-bottom: 0.15rem; }

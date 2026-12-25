@@ -63,15 +63,20 @@ export default function About() {
           <div className={`${styles.right} fade-right`}>
             <div className={styles.profileCard}>
               <div className={styles.profileHeader}>
-                <img
-                  src="/ramkumar-p-profile-1x1.jpg"
-                  alt="Ramkumar P – Enterprise AI Architect and AI Researcher, Bangalore, India"
-                  className={styles.profileAvatar}
-                  width="400"
-                  height="400"
-                  loading="eager"
-                  fetchpriority="high"
-                />
+                <figure className={styles.profileFigure}>
+                  <img
+                    src="/ramkumar-p-profile-1x1.jpg"
+                    alt="Ramkumar P – Enterprise AI Architect and AI Researcher, Bangalore, India"
+                    className={styles.profileAvatar}
+                    width="400"
+                    height="400"
+                    loading="eager"
+                    fetchpriority="high"
+                  />
+                  <figcaption className={styles.profileCaption}>
+                    Ramkumar P, AI Architect, Bangalore
+                  </figcaption>
+                </figure>
                 <div>
                   <div className={styles.profileName}>Ramkumar P</div>
                   <div className={styles.profileRole}>AI Architect · Enterprise Architect</div>

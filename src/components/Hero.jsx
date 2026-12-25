@@ -102,15 +102,20 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.15, ease: 'easeOut' }}
         >
           <div className={styles.heroImgWrap}>
-            <img
-              src="/ramkumar-p-profile-1x1.jpg"
-              alt="Ramkumar P, Enterprise AI Architect and AI Researcher, Bangalore, India"
-              className={styles.heroImg}
-              width="800"
-              height="800"
-              loading="eager"
-              fetchpriority="high"
-            />
+            <figure className={styles.heroFigure}>
+              <img
+                src="/ramkumar-p-profile-1x1.jpg"
+                alt="Ramkumar P, Enterprise AI Architect and AI Researcher, Bangalore, India"
+                className={styles.heroImg}
+                width="800"
+                height="800"
+                loading="eager"
+                fetchpriority="high"
+              />
+              <figcaption className={styles.heroCaption}>
+                Ramkumar P — AI Architect and AI Researcher, Bangalore, India
+              </figcaption>
+            </figure>
             <div className={styles.badge1}>
               <span className={styles.badgeDot} />
               AI Architect · CSG
