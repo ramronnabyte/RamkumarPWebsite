@@ -13,7 +13,7 @@ export default function AboutPage({ onBack }) {
     const canon     = document.querySelector('link[rel="canonical"]');
     const prevCanon = canon?.getAttribute('href');
 
-    document.title = 'Ramkumar P — About | AI Architect, Enterprise AI, Bangalore';
+    document.title = 'Ramkumar P: About | AI Architect, Enterprise AI, Bangalore';
     metaDesc?.setAttribute('content', 'About Ramkumar P — Enterprise AI Architect with 14+ years building production AI platforms, RAG pipelines and Agentic AI systems. AI Architect at Creative Synergies Group, Bangalore. Member of AAAI, IEEE and ACM.');
     canon?.setAttribute('href', 'https://ramkumarp.in/about');
 

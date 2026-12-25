@@ -17,7 +17,7 @@ export default function FrameworksPage({ onBack }) {
     const canon     = document.querySelector('link[rel="canonical"]');
     const prevCanon = canon?.getAttribute('href');
 
-    document.title = 'Ramkumar P — CTO360 Frameworks | 69 Enterprise AI Frameworks';
+    document.title = 'Ramkumar P: CTO360 Frameworks | 69 Enterprise AI Frameworks';
     metaDesc?.setAttribute('content', "Ramkumar P's CTO360 Framework Reference Library — 69 enterprise strategy, AI governance, decision-making, risk and operations frameworks with visual diagrams. Includes TEDIF, SWOT, Cynefin, NIST AI RMF and 65 more.");
     canon?.setAttribute('href', 'https://ramkumarp.in/frameworks');
 

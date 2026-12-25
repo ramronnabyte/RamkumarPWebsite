@@ -12,7 +12,7 @@ export default function ExperiencePage({ onBack }) {
     const canon     = document.querySelector('link[rel="canonical"]');
     const prevCanon = canon?.getAttribute('href');
 
-    document.title = 'Ramkumar P — Professional Experience | 14+ Years Enterprise AI';
+    document.title = 'Ramkumar P: Professional Experience | 14+ Years Enterprise AI';
     metaDesc?.setAttribute('content', 'Ramkumar P — 14+ years enterprise technology and AI delivery. AI Architect at Creative Synergies Group, Bangalore. M.Tech Data Science & ML (PES University), CTO Leadership Programme (IIM Lucknow), PhD (AI) researcher.');
     canon?.setAttribute('href', 'https://ramkumarp.in/experience');
 
