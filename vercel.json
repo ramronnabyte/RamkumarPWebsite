@@ -1,5 +1,11 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "rewrites": [
+    { "source": "/about",       "destination": "/about.html" },
+    { "source": "/research",    "destination": "/research.html" },
+    { "source": "/experience",  "destination": "/experience.html" },
+    { "source": "/frameworks",  "destination": "/frameworks.html" },
+    { "source": "/(.*)",        "destination": "/index.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",

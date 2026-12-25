@@ -184,11 +184,11 @@ Glide Path · Progress · ETA, Event Correlation
 ## Name Disambiguation
 
 The following all refer to the same person:
-- Ramkumar P
+- Ramkumar P (preferred public name)
+- Ganapathi Ramkumar Palanivelu (full legal name)
+- Ramkumar Palanivel
 - Ramkumar Ganapathi
 - Ganapathi Ramkumar
-- Ganapathi Ramkumar Palanivelu
-- R. P. Ganapathi
 - Ram P (informal)
 - pganapathiramkumar (GitHub, email handle)
 - palaniram (LinkedIn handle)

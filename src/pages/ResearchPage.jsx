@@ -12,7 +12,7 @@ export default function ResearchPage({ onBack }) {
     const prevCanon = canon?.getAttribute('href');
 
     document.title = 'Research & Publications — Ramkumar P | AI Architect';
-    metaDesc?.setAttribute('content', 'Peer-reviewed research by Ramkumar P — AI Architect and PhD researcher at PES University. Published on Zenodo, indexed on ORCID. Topics: multi-modal GenAI, React code generation, ECG deep learning classification.');
+    metaDesc?.setAttribute('content', 'Research publications by Ramkumar P — AI Architect and PhD researcher at PES University. Published on Zenodo, indexed on ORCID. Topics: multi-modal GenAI, React code generation, ECG deep learning classification.');
     canon?.setAttribute('href', 'https://ramkumarp.in/research');
 
     return () => {
