@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import ScrollProgress from './components/ScrollProgress.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
+import SkillsTicker from './components/SkillsTicker.jsx';
 import About from './components/About.jsx';
 import PhotoCarousel from './components/PhotoCarousel.jsx';
 import Expertise from './components/Expertise.jsx';
@@ -54,6 +55,7 @@ export default function App() {
       <Navbar onFrameworks={() => goTo('/frameworks')} />
       <main>
         <Hero />
+        <SkillsTicker />
         <About />
         <PhotoCarousel />
         <Expertise />

@@ -1,0 +1,75 @@
+.wrapper {
+  position: relative;
+  overflow: hidden;
+  padding: 2.5rem 0;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+/* Edge fade masks */
+.fade {
+  position: absolute;
+  top: 0; left: 0;
+  width: 120px; height: 100%;
+  background: linear-gradient(to right, var(--bg-surface), transparent);
+  z-index: 2;
+  pointer-events: none;
+}
+.fadeRight {
+  left: auto; right: 0;
+  background: linear-gradient(to left, var(--bg-surface), transparent);
+}
+
+/* Each scrolling row */
+.row {
+  overflow: hidden;
+  width: 100%;
+}
+
+.row:hover .track {
+  animation-play-state: paused;
+}
+
+.track {
+  display: flex;
+  gap: 0.6rem;
+  width: max-content;
+  animation: marquee var(--dur, 50s) linear infinite var(--dir, normal);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  flex-shrink: 0;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  cursor: default;
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+  .row   { overflow-x: auto; padding-bottom: 0.5rem; }
+}
