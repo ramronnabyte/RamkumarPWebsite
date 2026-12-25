@@ -113,7 +113,7 @@ export default function Hero() {
                 fetchpriority="high"
               />
               <figcaption className={styles.heroCaption}>
-                Ramkumar P — AI Architect and AI Researcher, Bangalore, India
+                Ramkumar P: AI Architect and AI Researcher, Bangalore, India
               </figcaption>
             </figure>
             <div className={styles.badge1}>
