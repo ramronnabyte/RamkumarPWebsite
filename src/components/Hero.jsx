@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, Mail } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { motion, MotionConfig } from 'framer-motion';
 import styles from './Hero.module.css';
 
 const statConfigs = [
@@ -53,11 +53,23 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
         >
-          <div className={styles.tagRow}>
-            {tags.map(t => (
-              <span key={t} className={styles.tag}>{t}</span>
-            ))}
-          </div>
+          <MotionConfig reducedMotion="user">
+            <div className={styles.tagRow}>
+              {tags.map((t, i) => (
+                <motion.span
+                  key={t}
+                  className={styles.tag}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ type: 'spring', stiffness: 400, damping: 14, delay: 0.3 + i * 0.1 }}
+                  whileHover={{ y: -4, scale: 1.05, transition: { type: 'spring', stiffness: 450, damping: 15 } }}
+                  whileTap={{ scale: 0.95 }}
+                >
+                  {t}
+                </motion.span>
+              ))}
+            </div>
+          </MotionConfig>
 
           <h1 className={styles.name}>
             <span className={styles.nameAccent}>Ramkumar P</span>
