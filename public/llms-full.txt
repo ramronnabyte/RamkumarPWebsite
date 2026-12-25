@@ -103,7 +103,7 @@ Technology: React Native, Python, LangGraph, Azure OpenAI, AWS Bedrock, pgvector
 
 ### CTO360 (cto360.vercel.app)
 Decision-intelligence platform developed as IIM Lucknow CTO Programme capstone.
-Contains 69 enterprise frameworks organised across 10 business-critical workspaces.
+Contains 69 enterprise frameworks organised across 11 categories.
 Implements the TEDIF model (AI + Human gating for all decisions).
 Simulates live enterprise decisions with 69 strategic and analytical frameworks including
 SWOT, PESTLE, Cynefin, Balanced Scorecard, OKRs, RAPID, TEDIF, and 62 others.
