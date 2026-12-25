@@ -5,6 +5,7 @@
   <!-- Homepage: studio portrait, OG card, all event photographs -->
   <url>
     <loc>https://ramkumarp.in/</loc>
+    <image:image><image:loc>https://ramkumarp.in/ramkumar-p-og-portrait.jpg</image:loc></image:image>
     <image:image><image:loc>https://ramkumarp.in/ramkumar-p-iim-lucknow-cto-programme-portrait-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://ramkumarp.in/ramkumar-p-profile-1x1.jpg</image:loc></image:image>
     <image:image><image:loc>https://ramkumarp.in/ramkumar-p-profile-4x3.jpg</image:loc></image:image>
