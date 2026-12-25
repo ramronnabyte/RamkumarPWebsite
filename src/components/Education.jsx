@@ -22,6 +22,15 @@ const degrees = [
     desc: 'Doctoral research in AI, focusing on enterprise AI systems, agentic architectures, and responsible AI frameworks.',
   },
   {
+    degree: 'Executive MBA (PGPMEx)',
+    institution: 'Great Lakes Institute of Management',
+    year: 'Oct 2025 – Jan 2027',
+    status: 'Completed',
+    color: '#f97316',
+    barColor: 'linear-gradient(90deg, #f97316, #fb923c)',
+    desc: 'Executive MBA covering Marketing Management, Decision Analytics, Business Strategy, Financial Management, Organisational Behaviour & HR, Business Process Management, Supply Chain Management, Operations Management, Machine Learning, Python and KNIME. Completed Dec 2026.',
+  },
+  {
     degree: 'CTO Leadership Programme',
     institution: 'IIM Lucknow',
     year: 'Nov 2026',
