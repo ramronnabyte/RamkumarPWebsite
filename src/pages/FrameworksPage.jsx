@@ -62,12 +62,12 @@ export default function FrameworksPage({ onBack }) {
       {/* Header */}
       <header className={styles.header}>
         <div className={styles.headerInner}>
-          <button className={styles.backBtn} onClick={onBack} aria-label="Back to main site">
+          <a href="/" className={styles.backBtn} onClick={(e) => { e.preventDefault(); onBack(); }} aria-label="Back to main site">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
               <path d="M10 3L5 8L10 13" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
             <span>ramkumarp.in</span>
-          </button>
+          </a>
           <div className={styles.headerCenter}>
             <div className={styles.headerBadge}>CTO360</div>
             <h1 className={styles.headerTitle}>Framework Reference Library</h1>
@@ -195,7 +195,7 @@ export default function FrameworksPage({ onBack }) {
 
       <footer className={styles.footer}>
         <p>CTO360 · IIM Lucknow Executive Programme · Ramkumar P</p>
-        <button className={styles.footerBack} onClick={onBack}>← Back to ramkumarp.in</button>
+        <a href="/" className={styles.footerBack} onClick={(e) => { e.preventDefault(); onBack(); }}>← Back to ramkumarp.in</a>
       </footer>
     </div>
   );
