@@ -388,12 +388,12 @@ function CurveDiagram({ kind }) {
           <path d={axisPaths} stroke="#cbd5e1" strokeWidth={1.5} fill="none" />
           <line x1={ax} y1={ay + ah / 2} x2={ax + aw} y2={ay + ah / 2}
             stroke="#cbd5e1" strokeWidth={1} strokeDasharray="3,3" />
-          <path d={`M${pts.map(p => `${p.x},${p.y}`).join(' L')}`}
+          <path d={`M${pts.join(' L')}`}
             stroke={navy} strokeWidth={2} fill="none" />
           <circle cx={bep} cy={ay + ah / 2} r={4} fill={gold} />
-          <text x={bep + 6} y={ay + ah / 2 - 6} fontSize={8} fill={gold} fontWeight={700} fontFamily="system-ui,sans-serif">Payback</text>
+          <text x={bep + 6} y={ay + ah / 2 - 15} fontSize={8} fill={gold} fontWeight={700} fontFamily="system-ui,sans-serif">Payback</text>
           <text x={ax + aw * 0.1} y={ay + ah * 0.3} fontSize={8} fill={rose} fontFamily="system-ui,sans-serif">Invest</text>
-          <text x={ax + aw * 0.65} y={ay + ah * 0.25} fontSize={8} fill="#059669" fontFamily="system-ui,sans-serif">Positive NPV</text>
+          <text x={ax + aw * 0.68} y={ay + ah * 0.46} fontSize={8} fill="#059669" fontFamily="system-ui,sans-serif">Positive NPV</text>
           <text x={ax + aw / 2} y={ay + ah + 14} textAnchor="middle" fontSize={8} fill="#6b7280" fontFamily="system-ui,sans-serif">Time →</text>
         </svg>
       );
@@ -401,7 +401,7 @@ function CurveDiagram({ kind }) {
     case 'breakeven': {
       const cost = Array.from({ length: 20 }, (_, i) => {
         const x = ax + (i / 19) * aw;
-        const y = ay + ah - (0.3 + (i / 19) * 0.5) * ah;
+        const y = ay + ah - (0.2 + (i / 19) * 0.25) * ah;
         return `${x},${y}`;
       });
       const rev = Array.from({ length: 20 }, (_, i) => {
@@ -413,8 +413,8 @@ function CurveDiagram({ kind }) {
       return (
         <svg viewBox={`0 0 ${W} ${H}`} width="100%" style={{ display: 'block' }}>
           <path d={axisPaths} stroke="#cbd5e1" strokeWidth={1.5} fill="none" />
-          <path d={`M${cost.map(p => `${p.x},${p.y}`).join(' L')}`} stroke={rose} strokeWidth={2} fill="none" />
-          <path d={`M${rev.map(p => `${p.x},${p.y}`).join(' L')}`} stroke="#059669" strokeWidth={2} fill="none" />
+          <path d={`M${cost.join(' L')}`} stroke={rose} strokeWidth={2} fill="none" />
+          <path d={`M${rev.join(' L')}`} stroke="#059669" strokeWidth={2} fill="none" />
           <circle cx={bex} cy={ay + ah - 0.3 * ah} r={5} fill={gold} stroke="white" strokeWidth={1.5} />
           <text x={bex + 7} y={ay + ah - 0.3 * ah - 4} fontSize={8} fill={gold} fontWeight={700} fontFamily="system-ui,sans-serif">Break-even</text>
           <text x={ax + aw * 0.75} y={ay + ah * 0.1} fontSize={8} fill="#059669" fontFamily="system-ui,sans-serif">Revenue</text>
@@ -433,7 +433,7 @@ function CurveDiagram({ kind }) {
       return (
         <svg viewBox={`0 0 ${W} ${H}`} width="100%" style={{ display: 'block' }}>
           <path d={axisPaths} stroke="#cbd5e1" strokeWidth={1.5} fill="none" />
-          <path d={`M${pts.map(p => `${p.x},${p.y}`).join(' L')}`}
+          <path d={`M${pts.join(' L')}`}
             stroke={gold} strokeWidth={2.5} fill="none" />
           <text x={ax + aw * 0.1} y={ay + ah - ah * 0.1} fontSize={8} fill="#6b7280" fontFamily="system-ui,sans-serif">Slow</text>
           <text x={ax + aw * 0.42} y={ay + ah * 0.5} fontSize={8} fill={gold} fontWeight={700} fontFamily="system-ui,sans-serif">Accelerate</text>

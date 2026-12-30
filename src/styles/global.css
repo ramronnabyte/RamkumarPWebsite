@@ -95,6 +95,8 @@
 
 html { scroll-behavior: smooth; font-size: 16px; }
 
+#root { overflow-x: clip; }
+
 body {
   font-family: var(--font-sans);
   background: var(--bg-base);

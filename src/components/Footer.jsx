@@ -11,15 +11,15 @@ const socials = [
 ];
 
 const navLinks = [
-  { href: '#about',          label: 'About' },
-  { href: '#expertise',      label: 'Expertise' },
-  { href: '#experience',     label: 'Experience' },
-  { href: '#ai-systems',     label: 'AI Systems' },
-  { href: '#projects',       label: 'Projects' },
-  { href: '#education',      label: 'Education' },
-  { href: '#certifications', label: 'Certifications' },
-  { href: '#research',       label: 'Research' },
-  { href: '#contact',        label: 'Contact' },
+  { href: '/#about',          label: 'About' },
+  { href: '/#expertise',      label: 'Expertise' },
+  { href: '/#experience',     label: 'Experience' },
+  { href: '/#ai-systems',     label: 'AI Systems' },
+  { href: '/#projects',       label: 'Projects' },
+  { href: '/#education',      label: 'Education' },
+  { href: '/#certifications', label: 'Certifications' },
+  { href: '/#research',       label: 'Research' },
+  { href: '/#contact',        label: 'Contact' },
 ];
 
 const pageLinks = [
