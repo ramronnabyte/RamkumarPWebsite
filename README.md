@@ -16,7 +16,7 @@ Currently serving as **AI Architect at Creative Synergies Group**, Bangalore, le
 
 **Education:** M.Tech Data Science & Machine Learning, PES University · CTO Leadership Programme, IIM Lucknow · PhD (AI) researcher, PES University · DBA candidate, Walsh College USA · B.Tech IT, Anna University
 
-**Certifications:** Microsoft Azure Solutions Architect Expert (AZ-305) · Anthropic Certified — Claude AI · PMP
+**Certifications:** Microsoft Azure Solutions Architect Expert (AZ-305) · Anthropic Certified — Claude AI
 
 ---
 

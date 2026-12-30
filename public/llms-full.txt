@@ -24,8 +24,8 @@ platforms, RAG (Retrieval-Augmented Generation) pipelines, GenAI systems and mul
 enterprise architectures. He currently leads AI transformation across five business units at
 Creative Synergies Group (CSG), Bangalore.
 
-He holds the Azure Solutions Architect Expert certification (AZ-305), Anthropic Claude AI
-certification, AWS certifications and PMP. He is a PhD (AI) researcher at PES University
+He holds the Azure Solutions Architect Expert certification (AZ-305) and Anthropic Claude AI
+certifications. He is a PhD (AI) researcher at PES University
 (from November 2026) and completed the CTO Leadership Programme at IIM Lucknow (November 2026).
 He is a professional member of AAAI, IEEE and ACM.
 
@@ -46,14 +46,17 @@ He is a professional member of AAAI, IEEE and ACM.
 
 ## Certifications
 
-- Microsoft Certified: Azure Solutions Architect Expert (AZ-305)
-- Anthropic Certified — Claude AI
-- AWS Certified Solutions Architect
-- Project Management Professional (PMP)
-- TOGAF 9 Certified
-- Certified Scrum Master (CSM)
-- Google Cloud Professional Data Engineer
-- Certified Kubernetes Application Developer (CKAD)
+- Microsoft Certified: Azure Solutions Architect Expert (AZ-305) — active
+- Microsoft Certified: Azure Virtual Desktop Specialty (AZ-140) — active
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Azure: AZ-400, AZ-104, AZ-700, AZ-204 (expired)
+- Anthropic: Model Context Protocol Advanced, Claude Code in Action, Building with the Claude API, Claude Code 101
+- LangChain Academy: Deep Agents
+- Databricks: Lakehouse Architecture, Data Modeling Strategies
+- PMI: CPMAI and Generative AI for Project Managers course series
+- LinkedIn Learning: Vector Databases for RAG, Enterprise Architecture Foundations
+
+Note: Architecture practice is TOGAF- and Zachman-aligned (framework alignment, not a held TOGAF certification).
 
 ---
 

@@ -24,7 +24,7 @@ const degrees = [
   {
     degree: 'Executive MBA (PGPMEx)',
     institution: 'Great Lakes Institute of Management',
-    year: 'Oct 2025 – Jan 2027',
+    year: 'Oct 2025 – Dec 2026',
     status: 'Completed',
     color: '#f97316',
     barColor: 'linear-gradient(90deg, #f97316, #fb923c)',

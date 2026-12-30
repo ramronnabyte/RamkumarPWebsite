@@ -42,7 +42,7 @@ Canonical profile: https://ramkumarp.in
 - Cloud Architecture: AWS, Azure, GCP — TOGAF and Zachman aligned
 - AI Governance: NIST AI RMF, ISO/IEC 42001, Zero Trust security
 - CAD/PLM AI Automation: GraphRAG for Autodesk Inventor, Siemens UG NX
-- Certifications: AZ-305, Anthropic Certified, AWS, PMP, TOGAF 9
+- Certifications: Azure Solutions Architect Expert (AZ-305), Anthropic Certified — Claude AI. TOGAF-aligned architecture practice.
 
 ## Education
 
