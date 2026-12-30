@@ -11,8 +11,12 @@ const statConfigs = [
 ];
 
 function StatCounter({ num, suffix, fmt, label, delay }) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(num);
   useEffect(() => {
+    const reduce = typeof window !== 'undefined' && window.matchMedia
+      && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { setCount(num); return; }
+    setCount(0);
     const duration = 1800;
     let raf;
     const timer = setTimeout(() => {

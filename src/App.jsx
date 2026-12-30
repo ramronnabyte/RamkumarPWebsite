@@ -1,4 +1,3 @@
-import { useState, useEffect } from 'react';
 import ScrollProgress from './components/ScrollProgress.jsx';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
@@ -30,20 +29,10 @@ const getPage = (path) => {
   return 'home';
 };
 
-export default function App() {
-  const [page, setPage] = useState(getPage(window.location.pathname));
+export default function App({ initialPath = '/' }) {
+  const page = getPage(initialPath);
 
-  useEffect(() => {
-    const handler = () => setPage(getPage(window.location.pathname));
-    window.addEventListener('popstate', handler);
-    return () => window.removeEventListener('popstate', handler);
-  }, []);
-
-  const goTo = (path) => {
-    window.history.pushState({}, '', path);
-    setPage(getPage(path));
-    window.scrollTo(0, 0);
-  };
+  const goTo = (path) => { window.location.assign(path); };
 
   if (page === 'frameworks') return <FrameworksPage onBack={() => goTo('/')} />;
   if (page === 'about')      return <AboutPage      onBack={() => goTo('/')} />;
