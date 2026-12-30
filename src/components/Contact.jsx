@@ -5,6 +5,7 @@ import styles from './Contact.module.css';
 const contactLinks = [
   { icon: Mail,        color: '#6366f1', bg: 'rgba(99,102,241,0.1)',  label: 'Email',       value: 'pganapathiramkumar@gmail.com', href: 'mailto:pganapathiramkumar@gmail.com' },
   { icon: Mail,        color: '#ec4899', bg: 'rgba(236,72,153,0.1)', label: 'ACM Email',    value: 'ramkumarp4@acm.org',           href: 'mailto:ramkumarp4@acm.org' },
+  { icon: Mail,        color: '#D4AF37', bg: 'rgba(212,175,55,0.12)',label: 'IIM Lucknow Alumni', value: 'MDPL004857@iimlexecalumni.ac.in', href: 'mailto:MDPL004857@iimlexecalumni.ac.in' },
   { icon: Phone,       color: '#10b981', bg: 'rgba(16,185,129,0.1)',  label: 'Phone',       value: '+91 7996656111',               href: 'tel:+917996656111' },
   { icon: Linkedin,    color: '#0ea5e9', bg: 'rgba(14,165,233,0.1)',  label: 'LinkedIn',    value: 'linkedin.com/in/palaniram',    href: 'https://linkedin.com/in/palaniram', ext: true },
   { icon: Globe,       color: '#1e3a5f', bg: 'rgba(30,58,95,0.1)',   label: 'Personal Site',value: 'ramkumarp.in',                href: 'https://ramkumarp.in', ext: true },
