@@ -70,7 +70,7 @@ export default function FrameworksPage({ onBack }) {
           </a>
           <div className={styles.headerCenter}>
             <div className={styles.headerBadge}>CTO360</div>
-            <h1 className={styles.headerTitle}>Framework Reference Library</h1>
+            <h1 className={styles.headerTitle}>Framework Reference Library by Ramkumar P</h1>
             <p className={styles.headerSub}>69 frameworks, techniques and concepts — each with a diagram, the core idea in plain words, and where CTO360 uses it</p>
           </div>
           <div className={styles.searchWrap}>

@@ -25,7 +25,7 @@ export default function ExperiencePage({ onBack }) {
 
   return (
     <>
-      <SubPageNav onBack={onBack} title="Experience & Education" />
+      <SubPageNav onBack={onBack} title="Ramkumar P: Experience" />
       <main>
         <Experience />
         <Education />

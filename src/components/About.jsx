@@ -35,7 +35,7 @@ export default function About() {
             <h2 className="section-title">Architecting <span>AI-Driven</span> Enterprise Transformation</h2>
 
             <p className={styles.bio}>
-              <strong>Ramkumar P</strong> is an Enterprise AI Architect with 14+ years designing
+              <strong>Ramkumar P</strong> (Ganapathi Ramkumar Palanivelu) is an Enterprise AI Architect with 14+ years designing
               and delivering scalable AI platforms, multi-cloud architectures, and enterprise transformation
               programmes. Currently leading AI-driven engineering automation across CAD/PLM platforms
               with the President and senior leadership at Creative Synergies Group.

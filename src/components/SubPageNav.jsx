@@ -8,7 +8,7 @@ export default function SubPageNav({ onBack, title }) {
         <a href="/" className={styles.back} onClick={(e) => { e.preventDefault(); onBack?.(); }} aria-label="Back to home">
           <ArrowLeft size={14} strokeWidth={2.5} /> Home
         </a>
-        <span className={styles.title}>{title}</span>
+        <h1 className={styles.title}>{title}</h1>
         <span className={styles.brand}>ramkumarp.in</span>
       </div>
     </header>

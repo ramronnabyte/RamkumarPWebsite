@@ -24,7 +24,7 @@ export default function ResearchPage({ onBack }) {
 
   return (
     <>
-      <SubPageNav onBack={onBack} title="Research & Publications" />
+      <SubPageNav onBack={onBack} title="Ramkumar P: Research" />
       <main>
         <Research />
       </main>

@@ -40,6 +40,10 @@
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  margin: 0;
+  line-height: 1.4;
+  font-family: inherit;
+  letter-spacing: normal;
 }
 
 .brand {

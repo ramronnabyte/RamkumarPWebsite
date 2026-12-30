@@ -191,12 +191,14 @@ The following all refer to the same person:
 - Ramkumar P (preferred public name)
 - Ramkumar (short form)
 - Ram Kumar (two-word spelling)
+- Ram Kumar P
+- Ram P (informal)
 - Ram (informal short form)
 - Ganapathi Ramkumar Palanivelu (full legal name)
+- Ramkumar Palanivelu
 - Ramkumar Palanivel
-- Ramkumar Ganapathi
 - Ganapathi Ramkumar
-- Ram P (informal)
+- Ramkumar Ganapathi
 - pganapathiramkumar (GitHub, email handle)
 - palaniram (LinkedIn handle)
 
