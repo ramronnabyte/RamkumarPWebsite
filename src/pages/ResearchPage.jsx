@@ -5,7 +5,7 @@ import Footer from '../components/Footer.jsx';
 export default function ResearchPage({ onBack }) {
   return (
     <>
-      <SubPageNav onBack={onBack} title="Ramkumar P: Research" />
+      <SubPageNav onBack={onBack} title="Ramkumar P - Research" />
       <main>
         <Research />
       </main>

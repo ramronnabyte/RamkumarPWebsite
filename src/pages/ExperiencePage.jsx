@@ -6,7 +6,7 @@ import Footer from '../components/Footer.jsx';
 export default function ExperiencePage({ onBack }) {
   return (
     <>
-      <SubPageNav onBack={onBack} title="Ramkumar P: Experience" />
+      <SubPageNav onBack={onBack} title="Ramkumar P - Experience" />
       <main>
         <Experience />
         <Education />
