@@ -1,10 +1,11 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "rewrites": [
     { "source": "/about",       "destination": "/about.html" },
     { "source": "/research",    "destination": "/research.html" },
     { "source": "/experience",  "destination": "/experience.html" },
-    { "source": "/frameworks",  "destination": "/frameworks.html" },
-    { "source": "/(.*)",        "destination": "/index.html" }
+    { "source": "/frameworks",  "destination": "/frameworks.html" }
   ],
   "headers": [
     {

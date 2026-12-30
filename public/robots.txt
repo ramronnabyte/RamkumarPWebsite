@@ -1,40 +1,5 @@
 User-agent: *
 Allow: /
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-# OAI-SearchBot: ChatGPT Search discovery — allowed
-User-agent: OAI-SearchBot
-Allow: /
-
-# GPTBot: OpenAI training — disallowed
-User-agent: GPTBot
-Disallow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: DeepSeekBot
-Allow: /
-
-User-agent: MistralBot
-Allow: /
-
 Sitemap: https://ramkumarp.in/sitemap.xml
 Sitemap: https://ramkumarp.in/image-sitemap.xml
